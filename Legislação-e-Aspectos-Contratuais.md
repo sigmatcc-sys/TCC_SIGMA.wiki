@@ -204,10 +204,10 @@ Dessa forma, a integração entre tecnologia e legislação é essencial para o 
 
 ## Referências
 
-[1] BRASIL. Lei nº 13.709/2018 (LGPD).  
-[2] BRASIL. Lei nº 8.078/1990 (Código de Defesa do Consumidor).  
-[3] BRASIL. Lei nº 12.965/2014 (Marco Civil da Internet).  
-[4] ISO/IEC 27001 – Information Security Management.  
-[5] ISO/IEC 25010 – Software Quality Model.  
-[6] ABNT NBR 6023 – Referências.  
-[7] ABNT NBR 14724 – Trabalhos Acadêmicos.
+> 1.  BRASIL. Lei nº 13.709/2018 (LGPD).  
+> 2.  BRASIL. Lei nº 8.078/1990 (Código de Defesa do Consumidor).  
+> 3.  BRASIL. Lei nº 12.965/2014 (Marco Civil da Internet).  
+> 4.  ISO/IEC 27001 – Information Security Management.  
+> 5.  ISO/IEC 25010 – Software Quality Model.  
+> 6.  ABNT NBR 6023 – Referências.  
+> 7.  ABNT NBR 14724 – Trabalhos Acadêmicos.
