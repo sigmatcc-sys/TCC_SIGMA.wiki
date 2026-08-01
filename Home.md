@@ -80,4 +80,4 @@ Esta página se conecta com outras seções do projeto:
 
 [Prototipagem](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Prototipagem)
 
-[text](url)
+[Técnicas de Levantamento de Requisitos](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/T%C3%A9cnicas-de-Levantamento-de-Requisitos)
