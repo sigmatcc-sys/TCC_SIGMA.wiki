@@ -26,7 +26,7 @@ O projeto é dividido em três camadas principais:
 * Foco em usabilidade e experiência do usuário;
 * Estrutura modular para facilitar manutenção e expansão;
 
-## Tecnologias Utilizadas
+## Tecnologias Utilizadas no Projeto
 
 * Front-end
   * React
