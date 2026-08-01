@@ -72,7 +72,7 @@ O projeto é dividido em três camadas principais:
 
 Esta página se conecta com outras seções do projeto:
 
-> [Introdução](Introdução)
+[Introdução](Introdução)
 
 [Legislação e Aspectos Contratuais](Legislação e Aspectos Contratuais)
 
