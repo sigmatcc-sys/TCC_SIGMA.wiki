@@ -13,7 +13,7 @@ Após a validação da plataforma na microrregião inicial, o SIGMA poderá ser 
 
 A expansão ocorrerá de forma gradual, priorizando regiões com grande concentração de empresas prestadoras de serviços e elevado número de usuários conectados à internet. Inicialmente, serão incluídas cidades de médio porte e, posteriormente, capitais e grandes centros urbanos.
 
-### O crescimento da plataforma poderá ocorrer por meio das seguintes estratégias
+### Estratégias de Crescimento para Plataformas
 
 * Expansão para novas cidades, ampliando a quantidade de usuários e prestadores de serviços cadastrados;
 * Disponibilização da plataforma em novos estados, aumentando sua cobertura nacional;
