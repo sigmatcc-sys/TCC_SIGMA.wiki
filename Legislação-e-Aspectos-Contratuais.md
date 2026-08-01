@@ -5,7 +5,7 @@ A seguir, são apresentadas as principais regulamentações que impactam o proje
 
 ## Leis Federais
   ### Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018)
-A LGPD é a principal legislação que regula o tratamento de dados pessoais no Brasil. Como o SIGMA coleta e armazena informações de usuários e prestadores de serviço, essa lei tem impacto direto no sistema.
+> A LGPD é a principal legislação que regula o tratamento de dados pessoais no Brasil. Como o SIGMA coleta e armazena informações de usuários e prestadores de serviço, essa lei tem impacto direto no sistema.
 
 Principais exigências:
 
@@ -24,6 +24,8 @@ Impacto no sistema:
 * Armazenamento seguro de dados sensíveis;
 
 ### Código de Defesa do Consumidor (Lei nº 8.078/1990)
+> A Lei nº 8.078/1990, conhecida como o Código de Defesa do Consumidor (CDC), estabelece as regras e princípios de proteção para as relações de consumo no Brasil. Ela busca reequilibrar a relação jurídica entre quem compra (vulnerável) e quem vende
+
 Mesmo sendo uma plataforma intermediadora, o SIGMA pode ser enquadrado como fornecedor de serviços digitais.
 
 Impacto:
@@ -34,7 +36,7 @@ Impacto:
 * Garantia de canais de suporte e atendimento;
 
 ### Marco Civil da Internet (Lei nº 12.965/2014)
-Regulamenta o uso da internet no Brasil, estabelecendo princípios, direitos e deveres.
+> Conhecida como o Marco Civil da Internet, funciona como a "Constituição da Internet" no Brasil. Ela estabelece os princípios, garantias, direitos e deveres para o uso da rede no país, equilibrando a liberdade dos usuários e a responsabilidade das plataformas.
 
 Impacto:
 
@@ -58,10 +60,10 @@ O sistema deve permitir flexibilidade para que empresas cadastradas atendam às 
 
 
 ## Normas ISO
-Embora não obrigatórias em projetos acadêmicos, as normas ISO são referências importantes para qualidade e segurança.
+> As Normas ISO são padrões internacionais criados pela International Organization for Standardization (Organização Internacional de Padronização). Elas servem para estabelecer regras, diretrizes e características técnicas globais, garantindo que produtos, serviços, processos e sistemas sejam seguros, de alta qualidade e eficientes.
 
 ### ISO/IEC 27001 – Segurança da Informação
-Define práticas para proteção de dados e controle de acesso.
+> A norma internacional de referência para a Gestão da Segurança da Informação. Ela estabelece os requisitos para criar, implementar, manter e melhorar continuamente um Sistema de Gestão da Segurança da Informação (SGSI) dentro do contexto de qualquer organização.
 
 Impacto:
 
@@ -70,7 +72,7 @@ Impacto:
 * Proteção contra vazamentos;
 
 ### ISO/IEC 25010 – Qualidade de Software
-O sistema considera critérios de qualidade definidos pela ISO/IEC 25010, como usabilidade, confiabilidade e eficiência.
+> A norma internacional de referência que define o Modelo de Qualidade de Produto de Software e Sistemas de TIC. Ela substituiu a antiga norma ISO/IEC 9126 e fornece uma estrutura padronizada para que engenheiros, desenvolvedores e QAs possam especificar, medir e avaliar a qualidade técnica e funcional de um sistema digital.
 
 Impacto:
 
@@ -82,7 +84,9 @@ Impacto:
 As normas da ABNT são utilizadas principalmente para padronização da documentação do projeto.
 
 * ABNT NBR 6023 – Referências
+> A norma técnica brasileira que estabelece as regras e os elementos para a elaboração de referências em todo tipo de documento (como TCCs, teses, artigos e relatórios técnicos). Ela determina a ordem exata das informações, a pontuação e os destaques gráficos (negrito ou itálico) para identificar livros, sites, leis, artigos científicos e outros materiais.
 * ABNT NBR 14724 – Trabalhos acadêmicos
+> A norma técnica brasileira que especifica as regras gerais para a apresentação de trabalhos acadêmicos (como TCCs, monografias, dissertações e teses). Ela define desde a estrutura obrigatória do documento até a formatação visual das páginas (margens, fontes, espaçamentos)
 
 Impacto:
 
