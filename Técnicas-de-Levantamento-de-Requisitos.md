@@ -1,6 +1,4 @@
-# TÉCNICAS DE LEVANTAMENTO DE REQUISITOS
-
-## Metodologia Utilizada
+# Metodologia Utilizada
 ### Para identificar as necessidades dos usuários e garantir que o sistema atendesse às expectativas do público-alvo, foram utilizadas duas principais técnicas de levantamento de requisitos:
 
 * Entrevistas com usuários;
