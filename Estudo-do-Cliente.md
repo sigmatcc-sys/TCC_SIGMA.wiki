@@ -1,6 +1,4 @@
-# Estudo do Cliente
-
-## Perfil dos Clientes
+# Perfil dos Clientes
 ### O Projeto SIGMA possui dois públicos principais: usuários que procuram serviços e prestadores de serviços, representados por empresas e profissionais independentes.
 
 Os usuários são pessoas que desejam encontrar academias, escolas, centros culturais, professores particulares, profissionais autônomos e outros serviços urbanos de forma rápida, segura e organizada. Normalmente, esse público valoriza praticidade, rapidez, confiabilidade, avaliações de outros clientes e facilidade de contato com os prestadores.
