@@ -70,7 +70,7 @@ Impacto:
 * Proteção contra vazamentos;
 
 ### ISO/IEC 25010 – Qualidade de Software
-Define critérios como usabilidade, confiabilidade, desempenho e segurança.
+> O sistema considera critérios de qualidade definidos pela ISO/IEC 25010, como usabilidade, confiabilidade e eficiência.
 
 Impacto:
 
