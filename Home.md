@@ -29,19 +29,19 @@ O projeto é dividido em três camadas principais:
 ## Tecnologias Utilizadas no Projeto
 
 * Front-end
-  * React
-  * Vite
-  * Tailwind CSS
-  * React Router DOM
+  * HTML5
+  * CSS3
+  * Java Script
+  * React Native
 * Back-end
   * PHP
 * Banco de Dados
   * MariaDB
+  * SQL  
 * Ferramentas de Apoio
   * GitHub
-  * Figma
+  * Base44
   * Visual Studio Code
-  * XAMPP
 
 ## Estado Atual do Projeto
 
