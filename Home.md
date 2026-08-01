@@ -83,3 +83,5 @@ Esta página se conecta com outras seções do projeto:
 [Técnicas de Levantamento de Requisitos](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/T%C3%A9cnicas-de-Levantamento-de-Requisitos)
 
 [Vagão de Viabilidade](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Vag%C3%A3o-de-Viabilidade)
+
+[Área de Atuação](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/%C3%81rea-de-Atua%C3%A7%C3%A3o)
