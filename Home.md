@@ -81,3 +81,5 @@ Esta página se conecta com outras seções do projeto:
 [Prototipagem](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Prototipagem)
 
 [Técnicas de Levantamento de Requisitos](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/T%C3%A9cnicas-de-Levantamento-de-Requisitos)
+
+[Vagão de Viabilidade](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Vag%C3%A3o-de-Viabilidade)
