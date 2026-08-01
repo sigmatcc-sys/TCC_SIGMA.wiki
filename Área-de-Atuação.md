@@ -1,6 +1,4 @@
-# ÁREA DE ATUAÇÃO
-
-## Microrregião
+# Microrregião
 ### O Projeto SIGMA será inicialmente implantado no município de Mogi Guaçu, abrangendo também cidades vizinhas da mesma microrregião. A escolha dessa região deve-se à facilidade de acompanhamento do projeto, à proximidade com o público-alvo e à possibilidade de validar o funcionamento da plataforma em um ambiente com características semelhantes às encontradas em diversas cidades brasileiras.
 
 A região apresenta uma variedade de empresas, profissionais autônomos, instituições de ensino, academias, centros culturais e prestadores de serviços que podem utilizar a plataforma para divulgar suas atividades. Além disso, o crescente acesso à internet e o aumento da utilização de dispositivos móveis favorecem a adoção de soluções digitais voltadas à busca e contratação de serviços.
