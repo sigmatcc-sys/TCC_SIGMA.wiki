@@ -1,5 +1,5 @@
 # Metodologia Utilizada
-### Para identificar as necessidades dos usuários e garantir que o sistema atendesse às expectativas do público-alvo, foram utilizadas duas principais técnicas de levantamento de requisitos:
+Para identificar as necessidades dos usuários e garantir que o sistema atendesse às expectativas do público-alvo, foram utilizadas duas principais técnicas de levantamento de requisitos:
 
 * Entrevistas com usuários;
 * Aplicação de questionários;
@@ -7,7 +7,7 @@
 Além disso, foi realizada a análise de um relatório de avaliação do protótipo do sistema, permitindo validar os requisitos já implementados e identificar melhorias.
 
 ## Entrevista
-### As entrevistas foram realizadas com usuários que se enquadram no público-alvo do sistema. As perguntas aplicadas foram:
+As entrevistas foram realizadas com usuários que se enquadram no público-alvo do sistema. As perguntas aplicadas foram:
 
 * Você costuma ter dificuldade para encontrar serviços ou profissionais na sua cidade?
 * Como você procura esses serviços atualmente?
@@ -22,13 +22,13 @@ Além disso, foi realizada a análise de um relatório de avaliação do protót
 
 ## Respostas obtidas 
  A maioria dos entrevistados relatou dificuldade em encontrar serviços confiáveis, os métodos mais utilizados atualmente são redes sociais, indicações e pesquisas no Google. Os principais critérios valorizados são: facilidade de uso, rapidez e confiabilidade.
-###  Muitos usuários já utilizaram aplicativos, mas reclamam de:
+Muitos usuários já utilizaram aplicativos, mas reclamam de:
 
  * Falta de organização;
  * Informações incompletas;
  * Dificuldade de navegação;
 
- ### Todos afirmaram que utilizariam um sistema centralizado e as funcionalidades mais citadas são:
+Todos afirmaram que utilizariam um sistema centralizado e as funcionalidades mais citadas são:
 
  * Avaliação de usuários;
  * Perfis completos;
@@ -44,7 +44,7 @@ A confiança está relacionada a avaliações e informações claras.
 
 ## Questionário
 
-### Foi aplicado um questionário com perguntas objetivas e discursivas, as perguntas foram:
+Foi aplicado um questionário com perguntas objetivas e discursivas, as perguntas foram:
 * Você tem dificuldade para encontrar serviços?
 * Você já utilizou aplicativos para buscar profissionais?
 * Você confiaria em avaliações de outros usuários?
@@ -55,7 +55,7 @@ A confiança está relacionada a avaliações e informações claras.
 * Quais dificuldades você já enfrentou?
 * O que poderia melhorar nos sistemas atuais?
 
-### Resultados obtidos
+ ### Resultados obtidos
 * 80% afirmaram ter dificuldade em encontrar serviços.
 * 73% já utilizaram aplicativos similares.
 * 93% confiam em avaliações de outros usuários.
@@ -67,7 +67,7 @@ A confiança está relacionada a avaliações e informações claras.
 
 Com base nas respostas das entrevistas, questionários e no relatório de avaliação do protótipo, foi possível identificar padrões importantes.
 
-### De acordo com o relatório do Projeto SIGMA, houve aprovação total nas funcionalidades principais, como:
+De acordo com o relatório do Projeto SIGMA, houve aprovação total nas funcionalidades principais, como:
 
 * Eficiência dos filtros;
 * Clareza das informações;
@@ -85,7 +85,7 @@ Isso confirma que os requisitos levantados foram corretamente implementados no s
 
 ## Principais dificuldades encontradas
 
-### Apesar da alta aprovação, foram identificados pontos de melhoria:
+Apesar da alta aprovação, foram identificados pontos de melhoria:
 
 * Botões pequenos (problema de acessibilidade);
 * Barra de pesquisa pouco visível;
@@ -96,7 +96,7 @@ Essas informações reforçam a importância do refinamento da interface (UI/UX)
 
 ## Leis, Normas e Boas Práticas
 
-### O desenvolvimento do sistema deve considerar:
+O desenvolvimento do sistema deve considerar:
 
 * Leis
   * Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018)
@@ -111,6 +111,7 @@ Essas informações reforçam a importância do refinamento da interface (UI/UX)
   * Botões visíveis;
   * Contraste adequado;
   * Navegação simples;
+
 ### Boas práticas
 * Design responsivo;
 * Interface intuitiva;
@@ -121,7 +122,7 @@ Essas informações reforçam a importância do refinamento da interface (UI/UX)
 
 As técnicas de levantamento de requisitos permitiram compreender profundamente as necessidades do público-alvo.
 
-### Os resultados demonstram que:
+Os resultados demonstram que:
 
 * O problema identificado é real e relevante;
 * Existe forte aceitação da proposta do sistema;
