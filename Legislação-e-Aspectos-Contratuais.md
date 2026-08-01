@@ -202,12 +202,13 @@ A adequação às normas garante:
 
 Dessa forma, a integração entre tecnologia e legislação é essencial para o sucesso e a viabilidade do projeto.
 
-## Referências
 
-> 1.  BRASIL. Lei nº 13.709/2018 (LGPD).  
-> 2.  BRASIL. Lei nº 8.078/1990 (Código de Defesa do Consumidor).  
-> 3.  BRASIL. Lei nº 12.965/2014 (Marco Civil da Internet).  
-> 4.  ISO/IEC 27001 – Information Security Management.  
-> 5.  ISO/IEC 25010 – Software Quality Model.  
-> 6.  ABNT NBR 6023 – Referências.  
-> 7.  ABNT NBR 14724 – Trabalhos Acadêmicos.
+## Bibliografia
+
+> [1.  BRASIL. Lei nº 13.709/2018 (LGPD)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) 
+> [2.  BRASIL. Lei nº 8.078/1990 (Código de Defesa do Consumidor)](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)  
+> [3.  BRASIL. Lei nº 12.965/2014 (Marco Civil da Internet)](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm) 
+> [4.  ISO/IEC 27001 – Information Security Management](https://www.iso.org/standard/27001)  
+> [5.  ISO/IEC 25010 – Software Quality Model](https://www.iso.org/standard/78176.html)  
+> [6.  ABNT NBR 6023 – Referências](https://www.abntcatalogo.com.br/)  
+> [7.  ABNT NBR 14724 – Trabalhos Acadêmicos](https://www.abntcatalogo.com.br/)
