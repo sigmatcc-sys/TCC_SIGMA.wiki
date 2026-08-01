@@ -5,7 +5,7 @@ A seguir, são apresentadas as principais regulamentações que impactam o proje
 
 ## Leis Federais
   ### Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018)
-> A LGPD é a principal legislação que regula o tratamento de dados pessoais no Brasil. Como o SIGMA coleta e armazena informações de usuários e prestadores de serviço, essa lei tem impacto direto no sistema.
+A LGPD é a principal legislação que regula o tratamento de dados pessoais no Brasil. Como o SIGMA coleta e armazena informações de usuários e prestadores de serviço, essa lei tem impacto direto no sistema.
 
 Principais exigências:
 
@@ -70,7 +70,7 @@ Impacto:
 * Proteção contra vazamentos;
 
 ### ISO/IEC 25010 – Qualidade de Software
-> O sistema considera critérios de qualidade definidos pela ISO/IEC 25010, como usabilidade, confiabilidade e eficiência.
+O sistema considera critérios de qualidade definidos pela ISO/IEC 25010, como usabilidade, confiabilidade e eficiência.
 
 Impacto:
 
@@ -201,3 +201,13 @@ A adequação às normas garante:
 * Maior credibilidade do sistema;
 
 Dessa forma, a integração entre tecnologia e legislação é essencial para o sucesso e a viabilidade do projeto.
+
+## Referências
+
+[1] BRASIL. Lei nº 13.709/2018 (LGPD).  
+[2] BRASIL. Lei nº 8.078/1990 (Código de Defesa do Consumidor).  
+[3] BRASIL. Lei nº 12.965/2014 (Marco Civil da Internet).  
+[4] ISO/IEC 27001 – Information Security Management.  
+[5] ISO/IEC 25010 – Software Quality Model.  
+[6] ABNT NBR 6023 – Referências.  
+[7] ABNT NBR 14724 – Trabalhos Acadêmicos.
