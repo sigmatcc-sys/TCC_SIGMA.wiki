@@ -74,6 +74,6 @@ Esta página se conecta com outras seções do projeto:
 
 [Introdução](Introdução)
 
-[Legislação e Aspectos Contratuais](Legislaçâo e Aspectos Contratuais)
+[Legislação e Aspectos Contratuais](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Legisla%C3%A7%C3%A3o-e-Aspectos-Contratuais)
 
 
