@@ -68,7 +68,7 @@ O projeto é dividido em três camadas principais:
 * Otimização da navegação entre páginas;
 * Refinamento da interface visual;
 
-Organização do Projeto (Wiki)
+## Organização do Projeto (Wiki)
 Esta página se conecta com outras seções do projeto:
 
 [Introdução](Introdução)
