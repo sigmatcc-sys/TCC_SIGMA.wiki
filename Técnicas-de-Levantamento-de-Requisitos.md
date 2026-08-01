@@ -101,6 +101,7 @@ O desenvolvimento do sistema deve considerar:
 * Leis
   * Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018)
 >  A Lei nº 13.709/2018, conhecida como Lei Geral de Proteção de Dados Pessoais (LGPD), regula o tratamento de dados pessoais de pessoas físicas por parte de empresas públicas e privadas no Brasil. O principal objetivo é proteger os direitos fundamentais de liberdade, privacidade e o livre desenvolvimento da personalidade [L13709 - Planalto].
+
   * Proteção dos dados pessoais dos usuários;
   * Consentimento no uso de informações;
 * Normas e padrões
