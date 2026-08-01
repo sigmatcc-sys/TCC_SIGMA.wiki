@@ -5,7 +5,7 @@ A seguir, são apresentadas as principais regulamentações que impactam o proje
 
 ## Leis Federais
   ### Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018)
-A LGPD é a principal legislação que regula o tratamento de dados pessoais no Brasil. Como o SIGMA coleta e armazena informações de usuários e prestadores de serviço, essa lei tem impacto direto no sistema.
+> A LGPD é a principal legislação que regula o tratamento de dados pessoais no Brasil. Como o SIGMA coleta e armazena informações de usuários e prestadores de serviço, essa lei tem impacto direto no sistema.
 
 Principais exigências:
 
