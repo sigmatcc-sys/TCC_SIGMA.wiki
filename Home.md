@@ -74,6 +74,6 @@ Esta página se conecta com outras seções do projeto:
 
 [Introdução](Introdução)
 
-[Legislaçôes e Aspectos Contratuais](Legislações e Aspectos Contratuais)
+[Legislação e Aspectos Contratuais](Legislaçâo e Aspectos Contratuais)
 
 
