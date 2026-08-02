@@ -495,4 +495,4 @@ Entre as principais estratégias adotadas destacam-se:
 
 Essas decisões contribuem para tornar a utilização do SIGMA mais intuitiva, eficiente e agradável, reduzindo o tempo necessário para localizar serviços e melhorando a satisfação dos usuários.
 
-
+[Home](Home)
