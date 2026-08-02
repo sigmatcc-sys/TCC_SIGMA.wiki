@@ -126,3 +126,5 @@ Licença Figma Professional (opcional)   | R$ 75,00/mês
 Marketing Digital (opcional)            | R$ 300,00/mês
 
 Considerando apenas domínio e hospedagem, o custo inicial de implantação seria de aproximadamente R$ 340,00 no primeiro ano.
+
+[Home](Home)
