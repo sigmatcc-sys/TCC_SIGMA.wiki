@@ -1,5 +1,34 @@
 # Integrantes
 
+## Integrantes da Equipe
+
+A equipe responsável pelo desenvolvimento do Projeto SIGMA é composta pelos seguintes integrantes, que atuaram em diferentes etapas do projeto de acordo com suas competências e responsabilidades.
+
+* **Desenvolvimento Front-end:** Marcus Oliver
+* **Desenvolvimento Back-end:** Marcus Oliver, Lucas Godoy e Phelipe Gabriel
+* **Banco de Dados:** Marcus Oliver e Lucas Godoy
+* **Modelagem do Sistema (DER, UML e requisitos):** Marcus Oliver e Lucas Godoy
+* **Prototipação e Design (UI/UX):** Marcus Oliver
+* **Integração entre Front-end e Back-end:** Marcus Oliver, Lucas Godoy e Phelipe Gabriel
+* **Testes e Validação do Sistema:** Marcus Oliver e Luiz Guilherme
+* **Documentação do Projeto (TCC):** Marcus Oliver, Phelipe Gabriel e Pedro Nunes
+* **Pesquisa Bibliográfica:** Marcus Oliver, Phelipe Gabriel e Pedro Nunes
+* **Gerenciamento do Projeto:** Marcus Oliver
+* **Preparação da Apresentação Final:** Todos os integrantes
+
+### Descrição das funções
+
+**Marcus Oliver** – Responsável pelo gerenciamento do projeto, desenvolvimento do front-end, prototipação das interfaces (UI/UX), modelagem do sistema, banco de dados e participação na documentação e nos testes.
+
+**Lucas Godoy** – Responsável pelo desenvolvimento do back-end, modelagem do banco de dados, integração entre os módulos do sistema e apoio na modelagem da aplicação.
+
+**Phelipe Gabriel** – Responsável pelo desenvolvimento do back-end, integração dos serviços da aplicação e participação na elaboração da documentação do projeto.
+
+**Pedro Nunes** – Responsável pelo apoio na pesquisa bibliográfica e elaboração da documentação do Trabalho de Conclusão de Curso.
+
+**Luiz Guilherme** – Responsável pelos testes funcionais, validação das funcionalidades implementadas e identificação de possíveis melhorias no sistema.
+
+
 # Breve descrição do TCC
 
 O presente Trabalho de Conclusão de Curso consiste no desenvolvimento do Projeto SIGMA, uma plataforma digital desenvolvida para centralizar e integrar serviços urbanos em um único ambiente virtual. O sistema tem como finalidade facilitar a conexão entre usuários, empresas e profissionais independentes, permitindo que diferentes categorias de serviços sejam encontradas de forma rápida, organizada e segura.
