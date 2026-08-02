@@ -132,3 +132,5 @@ Os resultados demonstram que:
 * Há oportunidades de melhoria focadas em usabilidade e design;
 
 Dessa forma, o sistema SIGMA apresenta alto potencial de sucesso, pois foi desenvolvido com base em dados reais e validação direta com usuários.
+
+[Home](Home)
