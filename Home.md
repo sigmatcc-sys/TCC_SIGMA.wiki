@@ -3,6 +3,26 @@ O SIGMA é uma plataforma web para centralização de serviços urbanos, permiti
 
 Esta página reúne os principais pontos estruturais do projeto, servindo como referência rápida para entendimento, navegação e evolução do sistema.
 
+## Organização do Projeto (Wiki)
+
+Esta página se conecta com outras seções do projeto:
+
+[Introdução](Introdução)
+
+[Vagão de Viabilidade](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Vag%C3%A3o-de-Viabilidade) 
+
+[Técnicas de Levantamento de Requisitos](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/T%C3%A9cnicas-de-Levantamento-de-Requisitos)
+
+[Prototipagem](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Prototipagem)
+
+[Portadora do Cliente](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Portadora-do-Cliente) 
+
+[Área de Atuação](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/%C3%81rea-de-Atua%C3%A7%C3%A3o) 
+
+[Concorrentes](Concorrentes) 
+
+[Legislação e Aspectos Contratuais](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Legisla%C3%A7%C3%A3o-e-Aspectos-Contratuais)
+
 ## Estrutura do Sistema
 O projeto é dividido em três camadas principais:
 
@@ -67,23 +87,3 @@ O projeto é dividido em três camadas principais:
 * Ajustes na visibilidade da barra de busca;
 * Otimização da navegação entre páginas;
 * Refinamento da interface visual;
-
-## Organização do Projeto (Wiki)
-
-Esta página se conecta com outras seções do projeto:
-
-[Introdução](Introdução)
-
-[Vagão de Viabilidade](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Vag%C3%A3o-de-Viabilidade) 
-
-[Técnicas de Levantamento de Requisitos](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/T%C3%A9cnicas-de-Levantamento-de-Requisitos)
-
-[Prototipagem](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Prototipagem)
-
-[Portadora do Cliente](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Portadora-do-Cliente) 
-
-[Área de Atuação](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/%C3%81rea-de-Atua%C3%A7%C3%A3o) 
-
-[Concorrentes](Concorrentes) 
-
-[Legislação e Aspectos Contratuais](https://github.com/sigmatcc-sys/TCC---SIGMA/wiki/Legisla%C3%A7%C3%A3o-e-Aspectos-Contratuais)
