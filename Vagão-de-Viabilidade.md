@@ -24,23 +24,23 @@ O desenvolvimento do SIGMA requer uma infraestrutura composta por hardware, soft
 
 ## Linguagens de programação
 
-JavaScript (Front-end)
-PHP (Back-end)
-HTML5
-CSS3
-SQL
+JavaScript (Front-end), 
+PHP (Back-end), 
+HTML5, 
+CSS3, 
+SQL.
 
 Essas linguagens foram escolhidas por serem amplamente utilizadas no desenvolvimento de aplicações web, possuírem grande documentação e permitirem integração entre interface, lógica de negócio e banco de dados.
 
 
 ## Frameworks e bibliotecas
 
-React
-Vite
-React Router DOM
-Axios
-Tailwind CSS
-Lucide React
+React Web, 
+Vite, 
+React Router DOM, 
+Axios, 
+Tailwind CSS, 
+Lucide React.
 
 O React foi escolhido pela criação de interfaces dinâmicas e reutilizáveis, enquanto o Vite oferece maior velocidade durante o desenvolvimento. O React Router permite a navegação entre páginas, o Axios realiza a comunicação com a API, o Tailwind CSS agiliza a estilização e o Lucide React fornece ícones modernos para a interface.
 
@@ -79,11 +79,11 @@ Smartphones para testes de responsividade.
 
 ## Ferramentas utilizadas
 
-Visual Studio Code
-GitHub
-Figma
-XAMPP
-HeidiSQL
+Visual Studio Code, 
+GitHub, 
+Base44, 
+XAMPP, 
+HeidiSQL.
 
 
 ## Licenças
