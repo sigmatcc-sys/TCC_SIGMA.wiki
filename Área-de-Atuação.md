@@ -25,3 +25,5 @@ A expansão ocorrerá de forma gradual, priorizando regiões com grande concentr
 Embora o projeto não tenha como objetivo inicial a implantação de franquias ou filiais físicas, essa possibilidade poderá ser considerada futuramente caso haja necessidade de suporte regional, atendimento comercial ou expansão das operações.
 
 Dessa forma, o SIGMA apresenta potencial de crescimento contínuo, podendo evoluir de uma solução regional para uma plataforma nacional de integração de serviços urbanos, atendendo às necessidades de usuários, empresas e profissionais independentes em diferentes regiões do país.
+
+[Home](Home)
