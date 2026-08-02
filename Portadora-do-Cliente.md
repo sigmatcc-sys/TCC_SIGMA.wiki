@@ -67,3 +67,5 @@ Diante desse cenário, as principais necessidades identificadas são a centraliz
 
 ## Cliente Insatisfeito
  É o usuário que encontrou dificuldades durante a utilização da plataforma ou não obteve a experiência esperada. Nesses casos, a equipe buscará identificar as causas da insatisfação por meio de pesquisas, suporte técnico e coleta de feedback, promovendo melhorias contínuas para aumentar a qualidade do sistema e da experiência do usuário.
+
+[Home](Home)
