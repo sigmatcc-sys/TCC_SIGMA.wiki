@@ -76,13 +76,146 @@ O sistema deve priorizar uma navegação clara, organizada e eficiente, reduzind
 
 # Personas
 
+## Personas do Sistema
+
+### Persona 1 – Usuário Comum
+
+Nome: Mariana Alves
+
+Idade: 27 anos
+
+Profissão: Analista Administrativa
+
+Objetivos:
+
+* Encontrar serviços de qualidade próximos à sua localização.
+* Comparar preços e avaliações antes de contratar.
+* Economizar tempo na busca por empresas e profissionais.
+
+Dificuldades:
+
+* As informações estão espalhadas em diferentes aplicativos e redes sociais.
+* Dificuldade para comparar opções disponíveis.
+* Poucas informações confiáveis sobre alguns prestadores de serviço.
+
+Conhecimentos tecnológicos:
+
+* Intermediário.
+* Utiliza frequentemente aplicativos, redes sociais e compras online.
+
+Necessidades:
+
+* Plataforma intuitiva.
+* Busca rápida e eficiente.
+* Avaliações confiáveis.
+* Comunicação direta com empresas e profissionais.
+
+
+### Persona 2 – Profissional Independente
+
+Nome: Lucas Ferreira
+
+Idade: 34 anos
+
+Profissão: Professor Particular de Matemática
+
+Objetivos:
+
+* Divulgar seus serviços.
+* Conseguir novos alunos.
+* Aumentar sua presença digital.
+
+Dificuldades:
+
+* Pouca visibilidade nas redes sociais.
+* Alto custo de anúncios.
+* Dependência de indicações para conquistar clientes.
+
+Conhecimentos tecnológicos:
+
+* Intermediário.
+* Utiliza aplicativos de mensagens, redes sociais e plataformas de videoconferência.
+
+Necessidades:
+
+* Cadastro simples.
+* Divulgação de serviços.
+* Recebimento de avaliações.
+* Contato direto com clientes.
+
+
+### Persona 3 – Empresa
+
+Nome: Academia Alpha Fitness
+
+Idade: 8 anos de mercado
+
+Segmento: Academia
+
+Objetivos:
+
+* Aumentar a quantidade de clientes.
+* Divulgar planos e serviços.
+* Fortalecer sua presença digital.
+
+Dificuldades:
+
+* Concorrência elevada.
+* Necessidade de investir constantemente em publicidade.
+* Baixo alcance em algumas plataformas digitais.
+
+Conhecimentos tecnológicos:
+
+* Intermediário.
+* Utiliza sistemas de gestão, redes sociais e ferramentas de marketing digital.
+
+Necessidades:
+
+* Página personalizada.
+* Divulgação dos serviços oferecidos.
+* Recebimento de avaliações dos clientes.
+* Canal direto de comunicação com potenciais clientes.
+
+
+### Persona 4 – Administrador do Sistema
+
+Nome: Rafael Costa
+
+Idade: 30 anos
+
+Profissão: Administrador da Plataforma SIGMA
+
+Objetivos:
+
+* Gerenciar o funcionamento do sistema.
+* Garantir a qualidade das informações cadastradas.
+* Monitorar usuários, empresas e profissionais.
+
+Dificuldades:
+
+* Controlar grande volume de cadastros.
+* Identificar conteúdos inadequados.
+* Manter a plataforma organizada e segura.
+
+Conhecimentos tecnológicos:
+
+* Avançado.
+* Possui experiência em sistemas web, bancos de dados e administração de plataformas.
+
+Necessidades:
+
+* Painel administrativo completo.
+* Gerenciamento de usuários e anúncios.
+* Ferramentas para moderação de conteúdo.
+* Relatórios e estatísticas do sistema.
+
+
 # Fluxo de Interação de Dados
 
 Este diagrama representa um **Diagrama de Casos de Uso (UML)**, que descreve as funcionalidades disponíveis no sistema e mostra quais atores podem executá-las. Os atores identificados são **Gestão**, **Empresa**, **Profissional** e **Usuário Comum**. A seguir está a descrição detalhada de cada funcionalidade.
 
----
 
-# Gestão
+## Gestão
 
 O ator **Gestão** representa o administrador da plataforma, responsável pelo controle geral do sistema. Seu papel é garantir o funcionamento adequado da aplicação, supervisionando os cadastros e monitorando os usuários.
 
@@ -98,9 +231,8 @@ O administrador também é responsável pelo gerenciamento dos profissionais cad
 
 Além dos profissionais e empresas, o administrador controla os usuários comuns. Essa funcionalidade permite acompanhar os cadastros, realizar alterações administrativas, bloquear contas quando necessário e garantir que o ambiente permaneça seguro e organizado.
 
----
 
-# Empresa
+## Empresa
 
 A **Empresa** representa organizações que desejam divulgar seus serviços e interagir com clientes por meio da plataforma.
 
@@ -132,9 +264,8 @@ Uma das principais funções da empresa é criar anúncios para divulgar seus se
 
 Após publicar anúncios, a empresa pode acompanhar seu desempenho. Essa funcionalidade permite verificar indicadores como interesse dos usuários, quantidade de visualizações, contatos recebidos e outras informações que auxiliam na avaliação da eficácia da divulgação realizada.
 
----
 
-# Profissional
+## Profissional
 
 O ator **Profissional** representa prestadores de serviço autônomos cadastrados na plataforma.
 
@@ -162,9 +293,8 @@ O profissional pode conversar diretamente com usuários interessados em contrata
 
 Além de atender usuários, o profissional também pode procurar empresas cadastradas na plataforma para estabelecer parcerias, oferecer serviços ou participar de oportunidades de trabalho.
 
----
 
-# Usuário Comum
+## Usuário Comum
 
 O **Usuário Comum** representa o cliente que procura serviços disponíveis na plataforma.
 
@@ -188,7 +318,6 @@ Quando encontra um serviço de interesse, o usuário pode iniciar uma conversa d
 
 Esta é a principal funcionalidade do usuário comum. Inicialmente, ele pesquisa os serviços disponíveis utilizando filtros como categoria ou localização. Ao encontrar um serviço de interesse, pode entrar em contato com o prestador para solicitar informações ou contratar o serviço. Também é possível adicionar serviços à lista de favoritos, facilitando futuras consultas. Após a conclusão do atendimento, o usuário pode registrar uma avaliação atribuindo uma nota e um comentário sobre a qualidade do serviço prestado, contribuindo para que outros usuários tenham informações sobre a reputação dos profissionais e empresas.
 
----
 
 ## Funcionamento geral do sistema
 
