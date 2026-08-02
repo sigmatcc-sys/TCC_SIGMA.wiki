@@ -33,3 +33,4 @@ Nesse contexto, o sistema SIGMA se diferencia por propor uma plataforma unificad
 
 De acordo com Laudon e Laudon (2020), sistemas de informação bem estruturados contribuem significativamente para a melhoria da experiência do usuário e para a otimização de processos. Dessa forma, o SIGMA busca reduzir a fragmentação das informações e aumentar a eficiência na contratação de serviços, apresentando-se como uma solução mais completa em relação às alternativas disponíveis.
 
+[Home](Home)
