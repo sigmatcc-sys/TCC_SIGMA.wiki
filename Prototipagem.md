@@ -394,5 +394,105 @@ para maior entendimento do usuário, mas futuramente poderíamos adicionar
 uma página para incluir uma documentação maior para maiores dúvidas.
 
  
+# UI / UX
+
+O desenvolvimento da interface do Projeto SIGMA foi baseado nos princípios de User Interface (UI) e User Experience (UX), priorizando simplicidade, organização, acessibilidade e facilidade de navegação. Todas as decisões de design tiveram como objetivo proporcionar uma experiência intuitiva para usuários, empresas e profissionais independentes, permitindo que as principais funcionalidades fossem encontradas rapidamente e com o mínimo de esforço.
+
+## Identidade Visual
+
+A identidade visual do SIGMA segue um estilo **moderno e minimalista**, transmitindo profissionalismo, organização e confiabilidade. O design utiliza poucos elementos visuais, espaços bem distribuídos e uma interface limpa, reduzindo a poluição visual e facilitando a leitura das informações.
+
+Essa escolha busca atender diferentes perfis de usuários, desde pessoas com pouca experiência em tecnologia até usuários mais experientes, tornando a plataforma agradável e intuitiva.
+
+
+## Paleta de Cores
+
+A paleta de cores foi definida para transmitir confiança, inovação e destaque aos principais elementos da interface.
+
+* #10182F (Azul escuro): utilizado como cor principal da identidade visual, representando confiança, segurança e profissionalismo.
+* #5FA8FF (Azul claro): empregado em elementos secundários, links e destaques visuais, proporcionando leveza e equilíbrio.
+* #F14907 (Laranja): utilizado em botões e chamadas para ação, destacando funcionalidades importantes e incentivando a interação do usuário.
+* #FFFFFF (Branco): aplicado como fundo principal para aumentar a legibilidade e proporcionar uma interface mais limpa.
+* #F5F5F5 (Cinza claro): utilizado em áreas secundárias, cartões e separação de conteúdos.
+
+A combinação dessas cores oferece bom contraste visual, melhora a leitura e cria uma identidade consistente em todas as páginas do sistema.
+
+
+## Tipografia
+
+A fonte escolhida para o projeto é a **Poppins**, amplamente utilizada em aplicações web modernas devido à sua excelente legibilidade e aparência contemporânea.
+
+Sua utilização proporciona:
+
+* leitura confortável;
+* boa adaptação a diferentes tamanhos de tela;
+* aparência moderna e profissional;
+* melhor organização da hierarquia visual.
+
+Foram utilizados diferentes pesos da fonte (300, 400, 500, 600 e 700) para destacar títulos, subtítulos e textos informativos.
+
+
+## Ícones
+
+Os ícones foram desenvolvidos utilizando a biblioteca **Lucide React**, que oferece elementos visuais modernos, consistentes e de fácil compreensão.
+
+Os ícones são empregados para representar funcionalidades como:
+
+* pesquisa;
+* perfil;
+* empresas;
+* profissionais;
+* categorias;
+* favoritos;
+* avaliações;
+* mensagens;
+* configurações.
+
+A utilização de ícones auxilia na identificação rápida das funcionalidades e reduz a necessidade de textos extensos na interface.
+
+
+
+## Acessibilidade
+
+A acessibilidade foi considerada durante todo o desenvolvimento da interface, buscando tornar o sistema utilizável pelo maior número possível de pessoas.
+
+Entre as medidas adotadas destacam-se:
+
+* contraste adequado entre texto e fundo;
+* botões com tamanho apropriado para interação;
+* navegação simples e intuitiva;
+* linguagem clara e objetiva;
+* organização lógica das informações;
+* compatibilidade com diferentes resoluções de tela.
+
+Essas práticas seguem recomendações de acessibilidade para aplicações web e contribuem para uma experiência mais inclusiva.
+
+
+## Responsividade
+
+O SIGMA foi desenvolvido seguindo o conceito de **design responsivo**, permitindo seu funcionamento em computadores, tablets e smartphones.
+
+A interface adapta automaticamente seus componentes conforme o tamanho da tela, reorganizando menus, cartões e formulários para manter a usabilidade em diferentes dispositivos.
+
+Essa característica amplia o alcance da plataforma e melhora a experiência dos usuários, independentemente do equipamento utilizado.
+
+
+## Experiência do Usuário (UX)
+
+A experiência do usuário foi um dos principais fatores considerados no desenvolvimento do projeto.
+
+O sistema foi planejado para reduzir o número de etapas necessárias para encontrar um serviço, utilizando uma navegação simples, menus organizados, filtros inteligentes e páginas objetivas.
+
+Entre as principais estratégias adotadas destacam-se:
+
+* interface limpa e organizada;
+* busca rápida por serviços;
+* filtros personalizados;
+* informações bem distribuídas;
+* padronização dos componentes visuais;
+* feedback visual durante as interações;
+* comunicação direta entre usuários e prestadores de serviço.
+
+Essas decisões contribuem para tornar a utilização do SIGMA mais intuitiva, eficiente e agradável, reduzindo o tempo necessário para localizar serviços e melhorando a satisfação dos usuários.
 
 
