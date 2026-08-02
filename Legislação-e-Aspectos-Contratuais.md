@@ -222,3 +222,5 @@ Dessa forma, a integração entre tecnologia e legislação é essencial para o 
 > [6.  ABNT NBR 6023 – Referências](https://www.abntcatalogo.com.br/)  
 
 > [7.  ABNT NBR 14724 – Trabalhos Acadêmicos](https://www.abntcatalogo.com.br/)
+
+[Home](Home)
