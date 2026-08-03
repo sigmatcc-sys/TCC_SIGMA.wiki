@@ -52,7 +52,7 @@ O projeto é dividido em três camadas principais:
   * HTML5
   * CSS3
   * Java Script
-  * React Native
+  * React Web
 * Back-end
   * PHP
 * Banco de Dados
