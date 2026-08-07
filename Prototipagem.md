@@ -393,7 +393,445 @@ A aplicação possui uma interface intuitiva com textos objetivos
 para maior entendimento do usuário, mas futuramente poderíamos adicionar
 uma página para incluir uma documentação maior para maiores dúvidas.
 
+# Prototipagem
+
+## Tela 1 – Tela Inicial (Escolha do Perfil)
+<img width="691" height="341" alt="image" src="https://github.com/user-attachments/assets/e10959e5-efad-4773-b034-853e8ad99baf" />
+
+## Objetivo
+Permitir que o usuário escolha o tipo de acesso ao sistema, direcionando-o para a experiência adequada (empresa, profissional ou usuário comum).
+
+## Funcionalidades
+•	Selecionar o tipo de usuário. 
+
+•	Direcionar para login ou cadastro correspondente.
  
+## Componentes utilizados
+•	Logo SIGMA
+ 
+•	Cards de seleção 
+
+•	Ícones 
+
+•	Botões 
+
+•	Título e descrição  
+
+## Fluxo de navegação
+Tela inicial → Seleção do perfil → Login ou Cadastro.
+
+## Decisões tomadas no design
+Foi utilizada uma interface simples e objetiva, permitindo que o usuário identifique rapidamente seu perfil e reduza erros durante o acesso ao sistema.
+
+
+## Tela 2 – Usuário Comum
+<img width="804" height="398" alt="image" src="https://github.com/user-attachments/assets/93075bb3-ce6d-4456-975c-70ba079d1d15" />
+
+## Objetivo
+Apresentar as opções de entrada para usuários comuns.
+
+## Funcionalidades
+•	Entrar na conta. 
+
+•	Criar uma nova conta. 
+
+## Componentes utilizados
+•	Botões 
+
+•	Ícone do usuário 
+
+•	Card central 
+
+•	Botão "Voltar" 
+
+## Fluxo de navegação
+Tela Inicial → Usuário Comum → Login ou Cadastro.
+
+## Decisões tomadas no design
+Os botões foram centralizados e destacados para facilitar a navegação e tornar o primeiro acesso mais intuitivo.
+
+
+## Tela 3 – Login
+<img width="788" height="389" alt="image" src="https://github.com/user-attachments/assets/2c2e36fe-b9a2-43d7-9ffa-dbd2497f8d93" />
+
+## Objetivo
+Permitir que usuários autenticados acessem a plataforma.
+
+## Funcionalidades
+•	Inserção de e-mail. 
+
+•	Inserção de senha. 
+
+•	Entrar. 
+
+•	Recuperação de senha.
+ 
+•	Acesso ao cadastro. 
+
+## Componentes utilizados
+•	Campos de texto
+ 
+•	Botão 
+
+•	Links 
+
+•	Ícone de usuário
+ 
+## Fluxo de navegação
+Usuário Comum → Login → Painel principal.
+
+## Decisões tomadas no design
+Foi adotado um layout limpo, reduzindo distrações e priorizando rapidez no acesso.
+
+
+## Tela 4 – Recuperação de Senha
+<img width="752" height="372" alt="image" src="https://github.com/user-attachments/assets/b6eed905-a1e6-45e7-a43a-16126bfef0a1" />
+
+## Objetivo
+Permitir a redefinição da senha.
+
+## Funcionalidades
+•	Informar e-mail.
+ 
+•	Enviar link de recuperação. 
+
+## Componentes utilizados
+•	Campo de e-mail 
+
+•	Botão 
+
+•	Ícone 
+
+## Fluxo de navegação
+Login → Recuperação de senha → E-mail.
+
+## Decisões tomadas no design
+A interface foi simplificada para que o usuário execute a recuperação em poucos passos.
+
+
+## Tela 5 – Cadastro
+<img width="834" height="427" alt="image" src="https://github.com/user-attachments/assets/d3c1bc5c-bd9e-4228-8cea-9ab52738f4e5" />
+
+## Objetivo
+Cadastrar novos usuários.
+
+## Funcionalidades
+•	Cadastro de dados pessoais. 
+
+•	Criação da conta. 
+
+## Componentes utilizados
+•	Campos de formulário 
+
+•	Botão 
+
+•	Ícones 
+
+## Fluxo de navegação
+Usuário Comum → Cadastro → Login.
+
+## Decisões tomadas no design
+O formulário foi organizado verticalmente para facilitar o preenchimento e reduzir erros.
+
+
+## Tela 6 – Painel de Gestão
+<img width="784" height="387" alt="image" src="https://github.com/user-attachments/assets/1bbbe045-cb51-496e-a681-7d62a29569ca" />
+
+## Objetivo
+Apresentar indicadores gerais da plataforma.
+
+## Funcionalidades
+•	Visualizar estatísticas. 
+
+•	Acompanhar quantidade de usuários, empresas e profissionais. 
+
+## Componentes utilizados
+•	Cards 
+
+•	Sidebar 
+
+•	Menu lateral 
+
+•	Dashboard 
+
+## Fluxo de navegação
+Login → Painel.
+
+## Decisões tomadas no design
+Foi utilizado um dashboard com cartões informativos para facilitar a leitura rápida das informações.
+
+
+## Tela 7 – Meus Anúncios
+<img width="886" height="436" alt="image" src="https://github.com/user-attachments/assets/3ce016a7-567a-49cb-8cd4-6d862ad455f6" />
+
+## Objetivo
+Permitir que empresas visualizem seus anúncios publicados.
+
+## Funcionalidades
+•	Visualizar anúncios. 
+
+•	Acompanhar status. 
+
+•	Editar futuramente. 
+
+## Componentes utilizados
+•	Cards 
+
+•	Imagens 
+
+•	Informações do anúncio 
+
+•	Sidebar 
+
+## Fluxo
+Painel → Meus Anúncios.
+
+## Decisões tomadas no design
+Os anúncios são apresentados em formato de cartões, facilitando sua identificação.
+
+
+## Tela 8 – Mensagens
+<img width="642" height="317" alt="image" src="https://github.com/user-attachments/assets/237b6856-fb96-44de-af9c-b874e5305e2a" />
+<img width="642" height="320" alt="image" src="https://github.com/user-attachments/assets/706ec52a-e22f-4194-9229-17acdb57121c" />
+
+## Objetivo
+Facilitar a comunicação entre usuários e prestadores de serviço.
+
+## Funcionalidades
+•	Buscar conversas. 
+
+•	Visualizar mensagens. 
+
+•	Contato direto. 
+
+## Componentes utilizados
+•	Barra de pesquisa 
+
+•	Lista de conversas 
+
+•	Sidebar 
+
+## Fluxo
+Painel → Mensagens.
+
+## Decisões tomadas no design
+A estrutura segue o padrão de aplicativos de mensagens, tornando a utilização familiar.
+
+
+## Tela 9 – Plano Empresarial
+<img width="622" height="306" alt="image" src="https://github.com/user-attachments/assets/f6c4fcea-5786-4171-9275-94f35f44c2cf" />
+<img width="623" height="308" alt="image" src="https://github.com/user-attachments/assets/eef374cd-32f9-476a-b9f2-8a1a8b9c2e55" />
+
+## Objetivo
+Apresentar os planos disponíveis.
+
+## Funcionalidades
+•	Visualizar benefícios. 
+
+•	Comparar recursos. 
+
+## Componentes utilizados
+•	Card do plano 
+
+•	Lista de benefícios 
+
+•	Botão 
+
+## Fluxo
+Painel → Plano Empresarial.
+
+## Decisões tomadas no design
+Os benefícios foram organizados em tópicos para facilitar a comparação.
+
+
+## Tela 10 – Publicar Serviço
+<img width="886" height="441" alt="image" src="https://github.com/user-attachments/assets/c420a7e1-24bd-4593-976a-ae7231c2065c" />
+
+## Objetivo
+Permitir que profissionais cadastrem novos serviços.
+
+## Funcionalidades
+•	Inserir título. 
+
+•	Categoria. 
+
+•	Horários. 
+
+•	Localização. 
+
+•	Descrição. 
+
+## Componentes
+•	Formulário 
+
+•	Campos 
+
+•	Botão 
+
+## Fluxo
+Painel → Publicar Serviço.
+
+## Decisões
+Foi escolhido um formulário organizado para tornar o cadastro simples e intuitivo.
+
+
+## Tela 11 – Empresas Cadastradas
+<img width="886" height="441" alt="image" src="https://github.com/user-attachments/assets/81895146-fcbb-4802-82dc-378dd39a31d9" />
+
+## Objetivo
+Exibir empresas disponíveis.
+
+## Funcionalidades
+•	Buscar empresas. 
+
+•	Visualizar informações. 
+
+
+•	Entrar no perfil. 
+
+## Componentes
+•	Barra de pesquisa 
+
+•	Cards 
+
+•	Botões 
+
+## Fluxo
+Buscar → Empresas.
+
+## Decisões
+As informações principais ficam visíveis sem necessidade de abrir o perfil.
+
+
+## Tela 12 – Busca
+<img width="886" height="443" alt="image" src="https://github.com/user-attachments/assets/c16d23f4-d61a-4306-84b8-04ff6ece7e04" />
+
+## Objetivo
+Permitir localizar serviços.
+
+## Funcionalidades
+•	Pesquisa. 
+
+•	Filtros. 
+
+•	Resultados. 
+
+## Componentes
+•	Campo de busca 
+
+•	Filtros 
+
+•	Cards 
+
+## Fluxo
+Home → Busca → Resultado.
+
+## Decisões
+Os filtros ficam na lateral para facilitar refinamentos sem perder os resultados da pesquisa.
+
+
+## Tela 13 – Avaliações
+<img width="886" height="442" alt="image" src="https://github.com/user-attachments/assets/cce477ec-d8e6-49b2-ab02-41cf6ef21ca8" />
+
+## Objetivo
+Exibir opiniões de usuários.
+
+## Funcionalidades
+•	Visualizar notas. 
+
+•	Ler comentários. 
+
+## Componentes
+•	Cards 
+
+•	Estrelas 
+
+•	Comentários 
+
+## Fluxo
+Perfil → Avaliações.
+
+## Decisões
+As avaliações foram destacadas para aumentar a confiança do usuário.
+
+
+## Tela 14 – Contatos
+<img width="886" height="437" alt="image" src="https://github.com/user-attachments/assets/86fbea46-35e6-413c-a453-6695476efca9" />
+
+## Objetivo
+Centralizar todas as conversas.
+
+## Funcionalidades
+•	Buscar contato. 
+
+•	Visualizar conversas. 
+
+## Componentes
+•	Lista 
+
+•	Barra de pesquisa 
+
+## Fluxo
+Menu → Contatos.
+
+## Decisões
+Interface semelhante a aplicativos de mensagens para facilitar o uso.
+
+
+## Tela 15 – Meu Perfil
+<img width="886" height="441" alt="image" src="https://github.com/user-attachments/assets/48287399-45a6-41e8-9c2d-fbb4db6fe28c" />
+
+## Objetivo
+
+Permitir visualizar informações pessoais.
+
+## Funcionalidades
+•	Visualizar dados. 
+
+•	Histórico de avaliações. 
+
+## Componentes
+•	Foto 
+
+•	Campos 
+
+•	Cards 
+
+## Fluxo
+Menu → Perfil.
+
+## Decisões
+As principais informações ficam concentradas em uma única tela.
+
+
+## Tela 16 – Editar Perfil
+<img width="726" height="441" alt="image" src="https://github.com/user-attachments/assets/81d8b901-cf30-4880-94a6-30db59390b52" />
+
+## Objetivo
+Permitir alterar informações cadastrais.
+
+## Funcionalidades
+•	Alterar nome. 
+
+•	Alterar telefone. 
+
+•	Alterar endereço. 
+
+•	Redefinir senha. 
+
+## Componentes
+•	Campos de edição 
+
+•	Botões 
+
+## Fluxo
+Meu Perfil → Editar → Salvar.
+
+## Decisões
+Foi mantido o mesmo padrão visual do restante do sistema para preservar a consistência da interface.
+
+
+
 # UI / UX
 
 O desenvolvimento da interface do Projeto SIGMA foi baseado nos princípios de User Interface (UI) e User Experience (UX), priorizando simplicidade, organização, acessibilidade e facilidade de navegação. Todas as decisões de design tiveram como objetivo proporcionar uma experiência intuitiva para usuários, empresas e profissionais independentes, permitindo que as principais funcionalidades fossem encontradas rapidamente e com o mínimo de esforço.
