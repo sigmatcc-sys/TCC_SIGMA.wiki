@@ -1,39 +1,39 @@
 # Requisitos Funcionais (RF)
 
-1. Gestão de Usuários
-1.1 - Cadastro de Usuários
+## 1. Gestão de Usuários
+### 1.1 - Cadastro de Usuários
 O sistema deve permitir o cadastro de diferentes tipos de usuários, sendo eles: usuários comuns, profissionais e empresas.
 O cadastro deve incluir dados como nome, e-mail, telefone, endereço e senha. Para profissionais e empresas, devem ser incluídas informações adicionais como descrição do serviço, valores e horários disponíveis.
 Além disso, o sistema deve permitir edição, exclusão e consulta desses dados.
 
-2. Gestão de Empresas
-2.1 - Cadastro de Empresas
+## 2. Gestão de Empresas
+### 2.1 - Cadastro de Empresas
 O sistema deve permitir que empresas cadastrem seus estabelecimentos, incluindo informações como localização, tipo de serviço, mensalidade, horários de funcionamento e disponibilidade.
 
-2.2 - Exibição de Empresas
+### 2.2 - Exibição de Empresas
 O sistema deve exibir as empresas cadastradas com base em filtros definidos pelo usuário, como localização, preço e categoria.
 
 2.3 - Avaliação de Empresas
 Os usuários comuns devem poder avaliar empresas por meio de notas e comentários, contribuindo para a reputação do estabelecimento.
 
-3. Gestão de Profissionais
-3.1 - Cadastro de Profissionais
+## 3. Gestão de Profissionais
+### 3.1 - Cadastro de Profissionais
 O sistema deve permitir que profissionais independentes cadastrem seus perfis com informações como currículo, área de atuação, valores cobrados e formas de contato.
 
-3.2 - Busca de Profissionais
+### 3.2 - Busca de Profissionais
 O sistema deve permitir que usuários filtrem profissionais com base em palavras-chave, localização, preço e avaliação.
 
-3.3 - Contato com Profissionais
+### 3.3 - Contato com Profissionais
 O sistema deve permitir que usuários entrem em contato com profissionais diretamente pela plataforma.
 
-3.4 - Avaliação de Profissionais
+### 3.4 - Avaliação de Profissionais
 Usuários devem poder avaliar os profissionais após a contratação, incluindo notas e comentários.
 
-4. Sistema de Busca e Filtros
+## 4. Sistema de Busca e Filtros
 4.1 - Busca Inteligente
 O sistema deve permitir que usuários realizem buscas utilizando palavras-chave para encontrar empresas e profissionais.
 
-4.2 - Filtros Personalizados
+### 4.2 - Filtros Personalizados
 O sistema deve oferecer filtros como:
 Localização
 Faixa de preço
@@ -41,36 +41,36 @@ Tipo de serviço
 Avaliações
 Esses filtros devem ajudar o usuário a encontrar as melhores opções de acordo com suas necessidades.
 
-5. Recomendação de Serviços
-5.1 - Sugestão de Opções
+## 5. Recomendação de Serviços
+### 5.1 - Sugestão de Opções
 O sistema deve sugerir empresas e profissionais com base nos dados fornecidos pelo usuário, como localização e orçamento.
 Essa recomendação deve priorizar as opções mais relevantes e bem avaliadas.
 
 
 # Requisitos Não Funcionais (RNF)
 
-1. Arquitetura e Performance
-1.1 - Modelo Cliente-Servidor
+## 1. Arquitetura e Performance
+### 1.1 - Modelo Cliente-Servidor
 O sistema deve utilizar arquitetura cliente-servidor, separando frontend e backend para melhor organização e manutenção.
 
-1.2 - Responsividade
+### 1.2 - Responsividade
 O sistema deve ser responsivo, funcionando corretamente em computadores, tablets e smartphones.
 
-1.3 - Desempenho
+### 1.3 - Desempenho
 O sistema deve apresentar respostas rápidas nas buscas e carregamento de dados, mesmo com grande volume de usuários.
 
-2. Segurança
-2.1 - Autenticação de Usuários
+## 2. Segurança
+### 2.1 - Autenticação de Usuários
 O sistema deve garantir login seguro, com criptografia de senhas e controle de acesso por tipo de usuário.
 
-2.2 - Proteção de Dados
+### 2.2 - Proteção de Dados
 O sistema deve proteger os dados dos usuários, garantindo confidencialidade e integridade das informações.
 
-3. Usabilidade
-3.1 - Interface Intuitiva
+## 3. Usabilidade
+### 3.1 - Interface Intuitiva
 O sistema deve possuir uma interface simples e fácil de usar, permitindo que usuários com diferentes níveis de conhecimento consigam utilizá-lo sem dificuldades.
 
-3.2 - Experiência do Usuário
+### 3.2 - Experiência do Usuário
 O sistema deve priorizar uma navegação clara, organizada e eficiente, reduzindo o tempo necessário para encontrar informações.
 
 
@@ -326,7 +326,7 @@ O fluxo de utilização da plataforma inicia com o cadastro dos atores (empresa,
 
 # Heurística de Nielsen
 
-1º Visibilidade do status do sistema
+### 1º Visibilidade do status do sistema
 
 O sistema utiliza mensagens para a alteração de dados,
 mas poderia ser acrescentado para quando o usuário faz
@@ -334,11 +334,11 @@ um cadastro ou login, e também mostrar o carregamento do
 sistema, levando em conta que irá suportar vários usuários,
 mas este último é opcional, porém recomendado.
 
-2º Compatibilidade com o mundo real
+### 2º Compatibilidade com o mundo real
 
 O sistema é fácil de entender e navegar
 
-3º Controle e liberdade do usuário
+### 3º Controle e liberdade do usuário
 
 Em geral, o projeto segue corretamente, mas alguns
 pontos precisam ser melhorados, como ao clicar em
@@ -347,11 +347,11 @@ outra ação que envolva exclusão ou saída, seria muito
 recomendado perguntar antes de realizar a ação, perguntar
 ao usuário se ele tem certeza.
 
-4º Consistência e padrões
+### 4º Consistência e padrões
 
 O sistema é bem padronizado e consistente
 
-5º Prevenção de erros
+### 5º Prevenção de erros
 
 Precisa, como visto na 3° Heurística, colocar mensagens
 de confirmação antes de ações sem volta para evitar
@@ -361,25 +361,25 @@ de dados do usuário, por exemplo: não permitir letras
 no campo telefone. E também ter uma opção para apagar
 mensagens enviadas erroneamente a outros usuários.
 
-6º Reconhecimento em vez de memorização
+### 6º Reconhecimento em vez de memorização
 
 Todos os elementos do sistema são fáceis de serem
 encontrados e compreendidos, só um pequeno detalhe,
 que no filtro de pesquisas no usuário comum, o filtro
 da avaliação por estrelas é difícil de enxergar.
 
-7º Flexibilidade e Eficiência de Uso
+### 7º Flexibilidade e Eficiência de Uso
 
 Os processos do sistema já são bem enxutos, não
 tendo necessidade de mudança.
 
-8º Design estético e minimalista
+### 8º Design estético e minimalista
 
 O sistema não tem excesso de informação ou
 funcionalidades que não são importantes para o
 usuário, com design simples, bonito e funcional.
 
-9º Ajudar usuários a reconhecer, diagnosticar e corrigir erros
+### 9º Ajudar usuários a reconhecer, diagnosticar e corrigir erros
 
 Como o projeto ainda é um protótipo, ele ainda não possui
 tantas mensagens de erro, no máximo campo incompleto ou errado,
@@ -387,7 +387,7 @@ mas futuramente é essencial colocar mensagens claras dos erros que
 podem ocorrer e explicar bem para que o usuário entenda a causa e
 saiba como resolver.
 
-10º Ajuda e Documentação
+### 10º Ajuda e Documentação
 
 A aplicação possui uma interface intuitiva com textos objetivos
 para maior entendimento do usuário, mas futuramente poderíamos adicionar
