@@ -1,126 +1,126 @@
 # Testes de Software
 
-1. Autenticação e Gerenciamento de Usuários
+## 1. Autenticação e Gerenciamento de Usuários
 
-## Caso de Teste: CT-AUTH-01
+### Caso de Teste: CT-AUTH-01
 
-## Caso de Teste: CT-AUTH-02
+### Caso de Teste: CT-AUTH-02
 
-## Caso de Teste: CT-AUTH-03
+### Caso de Teste: CT-AUTH-03
 
-## Caso de Teste: CT-AUTH-04
+### Caso de Teste: CT-AUTH-04
 
-## Caso de Teste: CT-AUTH-05
+### Caso de Teste: CT-AUTH-05
 
-## Testes Funcionais do Sistema
+## 2. Testes Funcionais do Sistema
 
-## Caso de Teste: CT-AUTH-06
+### Caso de Teste: CT-AUTH-06
 
-## Caso de Teste: CT-001
+### Caso de Teste: CT-001
 
-## Caso de Teste: CT-002
+### Caso de Teste: CT-002
 
-## Caso de Teste: CT-003
+### Caso de Teste: CT-003
 
-## Caso de Teste: CT-004
+### Caso de Teste: CT-004
 
-## Caso de Teste: CT-005
+### Caso de Teste: CT-005
 
-## Caso de Teste: CT-006
+### Caso de Teste: CT-006
 
-## Caso de Teste: CT-007
+### Caso de Teste: CT-007
 
-## Caso de Teste: CT-008
+### Caso de Teste: CT-008
 
-## Caso de Teste: CT-009
+### Caso de Teste: CT-009
 
-## Caso de Teste: CT-010
+### Caso de Teste: CT-010
 
-## Caso de Teste: CT-011
+### Caso de Teste: CT-011
 
-## Caso de Teste: CT-012
+### Caso de Teste: CT-012
 
-## Caso de Teste: CT-013
+### Caso de Teste: CT-013
 
-## Caso de Teste: CT-014
+### Caso de Teste: CT-014
 
-## Caso de Teste: CT-015
+### Caso de Teste: CT-015
 
-## Caso de Teste: CT-016
+### Caso de Teste: CT-016
 
-## Caso de Teste: CT-017
+### Caso de Teste: CT-017
 
-## Caso de Teste: CT-018
+### Caso de Teste: CT-018
 
-## Caso de Teste: CT-019
+### Caso de Teste: CT-019
 
-## Caso de Teste: CT-020
+### Caso de Teste: CT-020
 
-3. Testes de Interface, Usabilidade e Acessibilidade
+## 3. Testes de Interface, Usabilidade e Acessibilidade
 
-## Caso de Teste: CT-UI-01
+### Caso de Teste: CT-UI-01
 
-## Caso de Teste: CT-UI-02
+### Caso de Teste: CT-UI-02
 
-## Caso de Teste: CT-UI-03
+### Caso de Teste: CT-UI-03
 
-## Caso de Teste: CT-UI-04
+### Caso de Teste: CT-UI-04
 
-## Caso de Teste: CT-UI-05
+### Caso de Teste: CT-UI-05
 
-## Caso de Teste: CT-UI-06
+### Caso de Teste: CT-UI-06
 
-## Caso de Teste: CT-UI-07
+### Caso de Teste: CT-UI-07
 
-## Caso de Teste: CT-UI-08
+### Caso de Teste: CT-UI-08
 
-## Caso de Teste: CT-UI-09
+### Caso de Teste: CT-UI-09
 
-## Caso de Teste: CT-UI-10
+### Caso de Teste: CT-UI-10
 
-## Caso de Teste: CT-UI-11
+### Caso de Teste: CT-UI-11
 
-4. Integração, Segurança e Desempenho
+## 4. Integração, Segurança e Desempenho
 
-## Caso de Teste: CT-INT-01
+### Caso de Teste: CT-INT-01
 
-## Caso de Teste: CT-INT-02
+### Caso de Teste: CT-INT-02
 
-## Caso de Teste: CT-INT-03
+### Caso de Teste: CT-INT-03
 
-## Caso de Teste: CT-INT-04
+### Caso de Teste: CT-INT-04
 
-## Caso de Teste: CT-INT-05
+### Caso de Teste: CT-INT-05
 
-4.2 Testes de Segurança
+## 4.2 Testes de Segurança
 
-## Caso de Teste: CT-SEC-01
+### Caso de Teste: CT-SEC-01
 
-## Caso de Teste: CT-SEC-02
+### Caso de Teste: CT-SEC-02
 
-## Caso de Teste: CT-SEC-03
+### Caso de Teste: CT-SEC-03
 
-## Caso de Teste: CT-SEC-04
+### Caso de Teste: CT-SEC-04
 
-## Caso de Teste: CT-SEC-05
+### Caso de Teste: CT-SEC-05
 
-## Caso de Teste: CT-SEC-06
+### Caso de Teste: CT-SEC-06
 
-4.3 Testes de Desempenho
+## 4.3 Testes de Desempenho
 
-## Caso de Teste: CT-PERF-01
+### Caso de Teste: CT-PERF-01
 
-## Caso de Teste: CT-PERF-02
+### Caso de Teste: CT-PERF-02
 
-## Caso de Teste: CT-PERF-03
+### Caso de Teste: CT-PERF-03
 
-## Caso de Teste: CT-PERF-04
+### Caso de Teste: CT-PERF-04
 
-**Código do Teste:** CT-AUTH-01
+## **Código do Teste:** CT-AUTH-01
 
 **Nome do Teste:** Cadastro de Usuário Comum
 
-**Responsável:** Pessoa 1
+**Responsável:** Lucas Godoy
 
 **Data do Teste:** 13/08/2026
 
@@ -152,7 +152,7 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-AUTH-02
+### **Código do Teste:** CT-AUTH-02
 
 **Nome do Teste:** Cadastro de Profissional
 
@@ -188,7 +188,7 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-AUTH-03
+## **Código do Teste:** CT-AUTH-03
 
 **Nome do Teste:** Cadastro de Empresa
 
@@ -224,7 +224,7 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-AUTH-04
+## **Código do Teste:** CT-AUTH-04
 
 **Nome do Teste:** Cadastro com E-mail Já Existente
 
@@ -260,7 +260,7 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-AUTH-05
+## **Código do Teste:** CT-AUTH-05
 
 **Nome do Teste:** Login com Dados Corretos
 
@@ -296,7 +296,7 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-AUTH-06
+## **Código do Teste:** CT-AUTH-06
 
 **Nome do Teste:** Login com Dados Incorretos
 
@@ -332,7 +332,7 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-001
+## **Código do Teste:** CT-001
 
 **Nome do Teste:** Busca de Serviços por Palavra-Chave
 
@@ -368,7 +368,7 @@
 
 **Observações:** Funcionalidade opera conforme esperado. Busca case-insensitive.
 
-**Código do Teste:** CT-002
+## **Código do Teste:** CT-002
 
 **Nome do Teste:** Filtro por Categoria de Serviço
 
@@ -404,7 +404,7 @@
 
 **Observações:** Filtro funciona adequadamente. Possibilidade de combinar com outros filtros.
 
-**Código do Teste:** CT-003
+## **Código do Teste:** CT-003
 
 **Nome do Teste:** Filtro por Faixa de Preço Máximo
 
@@ -440,7 +440,7 @@
 
 **Observações:** Slider responsivo. Atualização em tempo real.
 
-**Código do Teste:** CT-004
+## **Código do Teste:** CT-004
 
 **Nome do Teste:** Filtro por Avaliação Mínima
 
@@ -476,7 +476,7 @@
 
 **Observações:** Funcionalidade válida para encontrar serviços de qualidade.
 
-**Código do Teste:** CT-005
+## **Código do Teste:** CT-005
 
 **Nome do Teste:** Visualização de Empresas no Dashboard
 
