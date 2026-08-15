@@ -1,11 +1,5 @@
 # Testes de Software
 
-Documento convertido para **Markdown**, formato compatível com o GitHub.
-
-> Conteúdo baseado no arquivo `Testes_Padronizados_Novas_Informacoes.docx`. A conversão preserva as informações do documento e adapta apenas a apresentação para Markdown.
-
-Documento atualizado e padronizado conforme o modelo de entrega. As novas informações foram incorporadas sem eliminar observações ou resultados encontrados nos testes.
-
 1. Autenticação e Gerenciamento de Usuários
 
 ## Caso de Teste: CT-AUTH-01
