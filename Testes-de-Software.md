@@ -156,7 +156,7 @@
 
 **Nome do Teste:** Cadastro de Profissional
 
-**Responsável:** Pessoa 1
+**Responsável:** Lucas Godoy
 
 **Data do Teste:** 13/08/2026
 
@@ -192,7 +192,7 @@
 
 **Nome do Teste:** Cadastro de Empresa
 
-**Responsável:** Pessoa 1
+**Responsável:** Lucas Godoy
 
 **Data do Teste:** 13/08/2026
 
@@ -228,7 +228,7 @@
 
 **Nome do Teste:** Cadastro com E-mail Já Existente
 
-**Responsável:** Pessoa 1
+**Responsável:** Lucas Godoy
 
 **Data do Teste:** 13/08/2026
 
@@ -264,7 +264,7 @@
 
 **Nome do Teste:** Login com Dados Corretos
 
-**Responsável:** Pessoa 1
+**Responsável:** Lucas Godoy
 
 **Data do Teste:** 13/08/2026
 
@@ -300,7 +300,7 @@
 
 **Nome do Teste:** Login com Dados Incorretos
 
-**Responsável:** Pessoa 1
+**Responsável:** Lucas Godoy
 
 **Data do Teste:** 13/08/2026
 
@@ -512,7 +512,7 @@
 
 **Observações:** Layout responsivo e informativo. Imagens carregam corretamente.
 
-**Código do Teste:** CT-006
+## **Código do Teste:** CT-006
 
 **Nome do Teste:** Visualização de Profissionais Autônomos
 
@@ -548,7 +548,7 @@
 
 **Observações:** Distinção clara entre empresas e profissionais.
 
-**Código do Teste:** CT-007
+## **Código do Teste:** CT-007
 
 **Nome do Teste:** Visualização de Detalhes do Serviço
 
@@ -584,7 +584,7 @@
 
 **Observações:** Imagem com boa resolução. Botão de contato funcional.
 
-**Código do Teste:** CT-008
+## **Código do Teste:** CT-008
 
 **Nome do Teste:** Exibição de Recomendados na Home
 
@@ -620,7 +620,7 @@
 
 **Observações:** Recomendações adequadas. Recomendado implementar personalização baseada no histórico.
 
-**Código do Teste:** CT-009
+## **Código do Teste:** CT-009
 
 **Nome do Teste:** Visualização de Avaliações e Classificações
 
@@ -656,7 +656,7 @@
 
 **Observações:** Sistema de estrelas visualmente claro. Comentários bem formatados.
 
-**Código do Teste:** CT-010
+## **Código do Teste:** CT-010
 
 **Nome do Teste:** Contato entre Usuário e Prestador - Abrir Conversa
 
@@ -692,7 +692,7 @@
 
 **Observações:** Redirecionamento automático funciona bem e conversa foi iniciada corretamente.
 
-**Código do Teste:** CT-011
+## **Código do Teste:** CT-011
 
 **Nome do Teste:** Envio de Mensagem para Prestador
 
@@ -728,7 +728,7 @@
 
 **Observações:** Envio instantâneo. Pressionar Enter também executa o envio.
 
-**Código do Teste:** CT-012
+## **Código do Teste:** CT-012
 
 **Nome do Teste:** Navegação - Menu Lateral e Links
 
@@ -764,7 +764,7 @@
 
 **Observações:** Menu responsivo e intuitivo. Item ativo destacado corretamente.
 
-**Código do Teste:** CT-013
+## **Código do Teste:** CT-013
 
 **Nome do Teste:** Funcionamento de Botões de Ação
 
@@ -800,7 +800,7 @@
 
 **Observações:** Botões contam com estados de loading e hover adequados, acompanhados de toasts informativos.
 
-**Código do Teste:** CT-014
+## **Código do Teste:** CT-014
 
 **Nome do Teste:** Favoritar Serviço - Adicionar aos Favoritos
 
@@ -836,7 +836,7 @@
 
 **Observações:** Persistência local funcionando e toast de confirmação exibido.
 
-**Código do Teste:** CT-015
+## **Código do Teste:** CT-015
 
 **Nome do Teste:** Remover Serviço dos Favoritos
 
@@ -872,7 +872,7 @@
 
 **Observações:** Animação de remoção suave com feedback visual claro.
 
-**Código do Teste:** CT-016
+## **Código do Teste:** CT-016
 
 **Nome do Teste:** Combinação de Múltiplos Filtros
 
@@ -908,7 +908,7 @@
 
 **Observações:** Combinação de filtros muito útil. Funciona bem em conjunto.
 
-**Código do Teste:** CT-017
+## **Código do Teste:** CT-017
 
 **Nome do Teste:** Reset de Filtros
 
@@ -944,7 +944,7 @@
 
 **Observações:** Funcionalidade útil para usuário. Reset instantâneo.
 
-**Código do Teste:** CT-018
+## **Código do Teste:** CT-018
 
 **Nome do Teste:** Navegação - Voltar para Página Anterior
 
@@ -980,7 +980,7 @@
 
 **Observações:** Navegação intuitiva agregando valor à experiência do usuário (UX).
 
-**Código do Teste:** CT-019
+## **Código do Teste:** CT-019
 
 **Nome do Teste:** Exibição de Serviços Próximos
 
@@ -1016,7 +1016,7 @@
 
 **Observações:** Recurso útil. Pode ser aprimorado futuramente com geolocalização em tempo real.
 
-**Código do Teste:** CT-020
+## **Código do Teste:** CT-020
 
 **Nome do Teste:** Contador de Resultados na Busca
 
@@ -1052,11 +1052,11 @@
 
 **Observações:** Feedback quantitativo instantâneo para o usuário.
 
-**Código do Teste:** CT-UI-01
+## **Código do Teste:** CT-UI-01
 
 **Nome do Teste:** Layout e Organização Visual das Telas
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1088,11 +1088,11 @@
 
 **Observações:** 1. Na barra vertical de navegação à esquerda, especificamente no perfil de Gestão, os símbolos dos profissionais e usuários comuns não aparecem.  2. Ao enviar mensagens para outros usuários no perfil da empresa, o espaço que contém a barra de mensagens e o botão de enviar ficam parcialmente fora da tela (ocorre especificamente no perfil Carlos Silva e no perfil profissional de João Pedro).  3. Na parte de mensagens do usuário comum, não aparece a barra de enviar mensagens, não sendo possível realizar a ação, a não ser que se apague as mensagens já enviadas.  4. Na barra de navegação lateral esquerda no perfil de empresa, a parte de anúncios não tem símbolo.  5. Caso na parte de contatos do usuário comum e no perfil da empresa, se envie uma mensagem e ela for mais longa, ela vai para fora da tela e não fica alinhada no espaço da mensagem.
 
-**Código do Teste:** CT-UI-02
+## **Código do Teste:** CT-UI-02
 
 **Nome do Teste:** Adaptabilidade e Responsividade Multidispositivo
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1124,11 +1124,11 @@
 
 **Observações:** Como os problemas acontecem em quase todas as telas, não foi colocado todas, mas o suficiente para entender o problema e alguns específicos.
 
-**Código do Teste:** CT-UI-03
+## **Código do Teste:** CT-UI-03
 
 **Nome do Teste:** Funcionalidade de Botões e Menus
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1160,11 +1160,11 @@
 
 **Observações:** 1. No perfil do profissional, um serviço não é publicado ao apertar o botão no formulário.  2. No perfil do profissional, do usuário comum e da empresa, as informações pessoais não se alteram ao pressionar o botão de alteração.  3. No perfil do profissional, ao modificar uma publicação e tentar salvar, a tela fica em branco e não é possível fazer nenhuma ação, sendo a única alternativa reiniciar a página.
 
-**Código do Teste:** CT-UI-04
+## **Código do Teste:** CT-UI-04
 
 **Nome do Teste:** Preenchimento e Comportamento de Campos e Formulários
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1196,11 +1196,11 @@
 
 **Observações:** 1. No perfil de gestão, ao tentar modificar os dados dos usuários, os campos de E-mail são aceitos sem @, e no de telefone é possível digitar letras.  2. Na parte de perfil dos perfis de empresa, profissional e usuário comum, no campo de e-mail é aceito o envio sem o símbolo @.  3. No campo de função ao publicar um serviço no perfil de profissional, caso o texto seja muito longo, ele extravasa a tela.  4. Em todos os campos de perfil não há restrição para campos vazios, permitindo salvar sem nenhuma informação.
 
-**Código do Teste:** CT-UI-05
+## **Código do Teste:** CT-UI-05
 
 **Nome do Teste:** Feedback Visual de Mensagens de Erro e Sucesso
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1232,11 +1232,11 @@
 
 **Observações:** 1. No perfil de empresa, não aparece uma notificação confirmando a eliminação de uma mensagem ao eliminá-la.
 
-**Código do Teste:** CT-UI-06
+## **Código do Teste:** CT-UI-06
 
 **Nome do Teste:** Fluxo e Usabilidade da Navegação
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1268,11 +1268,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-UI-07
+## **Código do Teste:** CT-UI-07
 
 **Nome do Teste:** Alternância e Consistência do Tema Claro / Escuro
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1304,11 +1304,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-UI-08
+## **Código do Teste:** CT-UI-08
 
 **Nome do Teste:** Legibilidade e Tipografia dos Textos
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1340,11 +1340,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-UI-09
+## **Código do Teste:** CT-UI-09
 
 **Nome do Teste:** Contraste e Visibilidade Visual de Cores
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1376,11 +1376,11 @@
 
 **Observações:** 1. No perfil de usuário, tanto na tela de filtro de pesquisa quanto nos detalhes de um serviço, as estrelas não selecionadas no modo claro são de difícil visualização devido ao baixo contraste.
 
-**Código do Teste:** CT-UI-10
+## **Código do Teste:** CT-UI-10
 
 **Nome do Teste:** Recursos de Acessibilidade e Suporte ao Daltonismo
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1412,11 +1412,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-UI-11
+## **Código do Teste:** CT-UI-11
 
 **Nome do Teste:** Verificação de Sobreposição e Quebra de Elementos
 
-**Responsável:** Pessoa 3
+**Responsável:** Pedro Nunes
 
 **Data do Teste:** 14/08/2026
 
@@ -1448,11 +1448,11 @@
 
 **Observações:** 1. As notificações flutuantes aparecem por cima dos elementos do canto superior direito da tela, impedindo o clique nesses botões até que a notificação desapareça ou seja fechada manualmente.
 
-**Código do Teste:** CT-INT-01
+## **Código do Teste:** CT-INT-01
 
 **Nome do Teste:** Integração Front-end leftrightarrow Back-end (Base44 SDK)
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1484,11 +1484,11 @@
 
 **Observações:** Necessário conectar os hooks e funções de serviço às chamadas reais do SDK Base44.
 
-**Código do Teste:** CT-INT-02
+## **Código do Teste:** CT-INT-02
 
 **Nome do Teste:** Integração Back-end leftrightarrow Banco de Dados
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1520,11 +1520,11 @@
 
 **Observações:** Os dados permanecem isolados no armazenamento local do navegador do utilizador.
 
-**Código do Teste:** CT-INT-03
+## **Código do Teste:** CT-INT-03
 
 **Nome do Teste:** Gravação e Persistência do Cadastro
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1556,11 +1556,11 @@
 
 **Observações:** Funciona perfeitamente em modo protótipo, mas perde a sincronização entre diferentes dispositivos/navegadores.
 
-**Código do Teste:** CT-INT-04
+## **Código do Teste:** CT-INT-04
 
 **Nome do Teste:** Consulta e Validação do Login
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1592,11 +1592,11 @@
 
 **Observações:** Deve ser integrado a um serviço de autenticação centralizado.
 
-**Código do Teste:** CT-INT-05
+## **Código do Teste:** CT-INT-05
 
 **Nome do Teste:** Atualização de Perfil de Utilizador
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1628,11 +1628,11 @@
 
 **Observações:** Requer sincronização com servidor central.
 
-**Código do Teste:** CT-SEC-01
+## **Código do Teste:** CT-SEC-01
 
 **Nome do Teste:** Rejeição de Credenciais Inválidas
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1664,11 +1664,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-SEC-02
+## **Código do Teste:** CT-SEC-02
 
 **Nome do Teste:** Validação e Sanitização de Entradas
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1700,11 +1700,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-SEC-03
+## **Código do Teste:** CT-SEC-03
 
 **Nome do Teste:** Proteção de Rotas por Perfil (RoleGuard)
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1736,11 +1736,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-SEC-04
+## **Código do Teste:** CT-SEC-04
 
 **Nome do Teste:** Proteção e Criptografia de Palavras-passe
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1772,11 +1772,11 @@
 
 **Observações:** Adequado para ambiente de testes/protótipo, mas necessita substituição por algoritmo seguro antes da produção.
 
-**Código do Teste:** CT-SEC-05
+## **Código do Teste:** CT-SEC-05
 
 **Nome do Teste:** Proteção contra Injeção de Scripts (XSS)
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1808,11 +1808,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-SEC-06
+## **Código do Teste:** CT-SEC-06
 
 **Nome do Teste:** Proteção contra Injeção SQL (SQL Injection)
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1844,11 +1844,11 @@
 
 **Observações:** A validação de injeção SQL deverá ser executada assim que a integração com a base de dados for concluída.
 
-**Código do Teste:** CT-PERF-01
+## **Código do Teste:** CT-PERF-01
 
 **Nome do Teste:** Tempo de Carregamento Inicial (Initial Load)
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1880,11 +1880,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-PERF-02
+## **Código do Teste:** CT-PERF-02
 
 **Nome do Teste:** Tempo de Resposta das Buscas e Filtros
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1916,11 +1916,11 @@
 
 **Observações:** Nenhuma.
 
-**Código do Teste:** CT-PERF-03
+## **Código do Teste:** CT-PERF-03
 
 **Nome do Teste:** Comportamento sob Volume de Dados
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
@@ -1952,11 +1952,11 @@
 
 **Observações:** Recomenda-se implementar paginação ou renderização virtual para suportar crescimentos na base de dados.
 
-**Código do Teste:** CT-PERF-04
+## **Código do Teste:** CT-PERF-04
 
 **Nome do Teste:** Simulação de Latência e Utilização
 
-**Responsável:** Pessoa 4
+**Responsável:** Phelipe Gabriel
 
 **Data do Teste:** 13/08/2026
 
