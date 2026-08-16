@@ -148,7 +148,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Print da tela de confirmação de cadastro e redirecionamento.
+**Evidências:** 
+
+<img width="481" height="314" alt="image" src="https://github.com/user-attachments/assets/92a130be-b645-46b1-b2c3-68e724bcd742" />
+
+<img width="481" height="302" alt="image" src="https://github.com/user-attachments/assets/18f9fd31-68e9-4a07-be29-dffd12668da5" />
+
 
 **Observações:** Nenhuma.
 
@@ -184,7 +189,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Print da tela do painel do profissional.
+**Evidências:** 
+
+<img width="309" height="327" alt="image" src="https://github.com/user-attachments/assets/74f7f715-c5f0-4b9b-97c5-eb03a221c62e" />
+
+<img width="538" height="233" alt="image" src="https://github.com/user-attachments/assets/e6e7ee73-58b5-40d9-8c55-1cd0590fca5a" />
+
 
 **Observações:** Nenhuma.
 
@@ -220,7 +230,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Print da tela de cadastro sem campos de Telefone e CPF.
+**Evidências:** 
+
+<img width="342" height="305" alt="image" src="https://github.com/user-attachments/assets/e3210631-0686-4864-bee0-efefc74d5d08" />
+
+<img width="497" height="248" alt="image" src="https://github.com/user-attachments/assets/5573570f-f426-4c91-9005-473361757078" />
+
 
 **Observações:** Nenhuma.
 
@@ -256,7 +271,9 @@
 
 **Status:** Aprovado
 
-**Evidências:** Print do alerta de erro em vermelho na tela de cadastro.
+**Evidências:** 
+
+<img width="796" height="555" alt="image" src="https://github.com/user-attachments/assets/c8440473-c24a-4f09-b043-f4819ea35f01" />
 
 **Observações:** Nenhuma.
 
@@ -292,7 +309,11 @@
 
 **Status:** Aprovado
 
-**Evidências:** Print da tela inicial do perfil após a realização do login.
+**Evidências:** 
+
+<img width="463" height="298" alt="image" src="https://github.com/user-attachments/assets/0003098d-7efb-408e-a561-ecf3310e612e" />
+
+<img width="461" height="289" alt="image" src="https://github.com/user-attachments/assets/f6dd6c7a-1698-48f2-aff0-27867f23db1d" />
 
 **Observações:** Nenhuma.
 
@@ -328,7 +349,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Print do alerta de falha na autenticação.
+**Evidências:** 
+
+<img width="377" height="326" alt="image" src="https://github.com/user-attachments/assets/3bf65e26-f45a-4e26-a9d3-a1e9a70dcb67" />
+
+<img width="375" height="332" alt="image" src="https://github.com/user-attachments/assets/b7d9626e-7c5d-4737-b728-1f4468247e9f" />
+
 
 **Observações:** Nenhuma.
 
