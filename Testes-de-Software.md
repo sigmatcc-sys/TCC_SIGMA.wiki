@@ -390,7 +390,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Lista de serviços exibida com 1 resultado correspondente.
+**Evidências:** 
+
+<img width="260" height="344" alt="image" src="https://github.com/user-attachments/assets/0b09eea0-69bb-4652-b903-e9c8d5508e1d" />
+
 
 **Observações:** Funcionalidade opera conforme esperado. Busca case-insensitive.
 
@@ -426,7 +429,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Grid de serviços mostrando apenas academias.
+**Evidências:** 
+
+<img width="300" height="256" alt="image" src="https://github.com/user-attachments/assets/a05c40c0-bd0c-4214-9dd5-477e858f5fa6" />
+
 
 **Observações:** Filtro funciona adequadamente. Possibilidade de combinar com outros filtros.
 
@@ -462,7 +468,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Serviços exibidos com preços entre R 50 e R 100.
+**Evidências:** 
+
+<img width="450" height="281" alt="image" src="https://github.com/user-attachments/assets/54118469-6555-41a7-b176-1b9110169c32" />
+
 
 **Observações:** Slider responsivo. Atualização em tempo real.
 
@@ -498,7 +507,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Todos os serviços exibidos possuem classificação maior ou igual a 4.0.
+**Evidências:** 
+
+<img width="450" height="224" alt="image" src="https://github.com/user-attachments/assets/2349787f-4d30-4b5c-9c6f-a6f7e520d542" />
+
 
 **Observações:** Funcionalidade válida para encontrar serviços de qualidade.
 
@@ -534,7 +546,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Grid com 4 cards de serviços na seção Recomendados.
+**Evidências:** 
+
+<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/af376a2c-301f-4861-95db-701c026b333d" />
+
+<img width="450" height="263" alt="image" src="https://github.com/user-attachments/assets/4c949e14-7fb9-414b-b53e-328ef648e58a" />
+
 
 **Observações:** Layout responsivo e informativo. Imagens carregam corretamente.
 
@@ -570,7 +587,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Cards mostrando profissionais com avaliações 4.5+.
+**Evidências:** 
+
+<img width="450" height="145" alt="image" src="https://github.com/user-attachments/assets/5c1ce97a-8763-47e7-8b37-6954bfa0f652" />
+
 
 **Observações:** Distinção clara entre empresas e profissionais.
 
@@ -606,7 +626,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Página de detalhes completa com todas as seções.
+**Evidências:** 
+
+<img width="450" height="226" alt="image" src="https://github.com/user-attachments/assets/5fd4ce94-4a84-405e-9fce-3ab331020c7c" />
+
 
 **Observações:** Imagem com boa resolução. Botão de contato funcional.
 
@@ -642,7 +665,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Grid com 4 cards na primeira seção.
+**Evidências:** 
+
+<img width="900" height="286" alt="image" src="https://github.com/user-attachments/assets/eb6f9637-ba61-4b65-97ae-415c631b4f8d" />
+
 
 **Observações:** Recomendações adequadas. Recomendado implementar personalização baseada no histórico.
 
@@ -678,7 +704,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Seção mostrando 3 avaliações com notas e comentários.
+**Evidências:** 
+
+<img width="450" height="265" alt="image" src="https://github.com/user-attachments/assets/848c197b-bcce-4c0d-8595-bd826179d5dc" />
+
 
 **Observações:** Sistema de estrelas visualmente claro. Comentários bem formatados.
 
@@ -714,7 +743,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Chat aberto com Carlos Silva na lista de contatos.
+**Evidências:** 
+
+<img width="450" height="219" alt="image" src="https://github.com/user-attachments/assets/c2116606-e5e4-4e27-ba2f-ba3cdec6d630" />
+
 
 **Observações:** Redirecionamento automático funciona bem e conversa foi iniciada corretamente.
 
@@ -750,7 +782,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Mensagem apareceu no chat com formatação correta.
+**Evidências:** 
+
+<img width="450" height="310" alt="image" src="https://github.com/user-attachments/assets/f830d741-b3a2-411c-aec6-bd4b8dc24428" />
+
 
 **Observações:** Envio instantâneo. Pressionar Enter também executa o envio.
 
@@ -786,7 +821,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Navegação testada em todos os itens do menu.
+**Evidências:**
+
+<img width="450" height="227" alt="image" src="https://github.com/user-attachments/assets/5220aa86-6ba6-440d-9f66-4248df84f1a0" />
+
+<img width="450" height="229" alt="image" src="https://github.com/user-attachments/assets/7d7be30a-17ca-498b-b772-f87ab5cef978" />
+
 
 **Observações:** Menu responsivo e intuitivo. Item ativo destacado corretamente.
 
@@ -822,7 +862,20 @@
 
 **Status:** Aprovado
 
-**Evidências:** Botões testados em 5 contextos diferentes.
+**Evidências:** 
+
+<img width="450" height="235" alt="image" src="https://github.com/user-attachments/assets/5c903544-463e-4539-aadd-52e41521fd28" />
+
+<img width="450" height="162" alt="image" src="https://github.com/user-attachments/assets/447b6d3e-241e-4ff8-81f6-4be78d4e2794" />
+
+<img width="403" height="128" alt="image" src="https://github.com/user-attachments/assets/89c45843-e9bc-49ab-bbb7-2d7bed1864a2" />
+
+<img width="450" height="192" alt="image" src="https://github.com/user-attachments/assets/fb766fa5-af85-4e74-8938-7d34aa2d4aa1" />
+
+<img width="304" height="227" alt="image" src="https://github.com/user-attachments/assets/34cc6dfd-c9db-4fec-ba6d-d4aa77aaa7a5" />
+
+<img width="450" height="244" alt="image" src="https://github.com/user-attachments/assets/2e8597a7-286c-43ae-9611-d150c700e2bd" />
+
 
 **Observações:** Botões contam com estados de loading e hover adequados, acompanhados de toasts informativos.
 
@@ -858,7 +911,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Serviço favoritado exibido na lista de favoritos.
+**Evidências:** 
+
+<img width="249" height="274" alt="image" src="https://github.com/user-attachments/assets/1c59157e-1df2-40b5-8517-8b82b7e3eb20" />
+
+<img width="266" height="327" alt="image" src="https://github.com/user-attachments/assets/b4a5564d-1ccf-4843-8afd-964e62be9602" />
+
 
 **Observações:** Persistência local funcionando e toast de confirmação exibido.
 
@@ -894,7 +952,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Serviço removido após clique no ícone da lixeira.
+**Evidências:** 
+
+<img width="450" height="147" alt="image" src="https://github.com/user-attachments/assets/537f2b3b-9619-4417-aafe-fedc81f6342a" />
+
 
 **Observações:** Animação de remoção suave com feedback visual claro.
 
@@ -930,7 +991,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** Resultado único mostrando academia dentro dos parâmetros.
+**Evidências:** 
+
+<img width="450" height="255" alt="image" src="https://github.com/user-attachments/assets/8afc53ed-61fd-4098-b5c5-1f8b4b6766ac" />
+
 
 **Observações:** Combinação de filtros muito útil. Funciona bem em conjunto.
 
@@ -966,7 +1030,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Painel de filtros com valores originais após reset.
+**Evidências:** 
+
+<img width="235" height="386" alt="image" src="https://github.com/user-attachments/assets/02cc0d74-3e22-4e2d-8e70-6b3301fd0bc8" />
+
+<img width="222" height="385" alt="image" src="https://github.com/user-attachments/assets/a08d9081-202a-4fa3-b8a3-714ae5c0a501" />
+
 
 **Observações:** Funcionalidade útil para usuário. Reset instantâneo.
 
@@ -1002,7 +1071,12 @@
 
 **Status:** Aprovado
 
-**Evidências:** Página de busca exibida após o clique.
+**Evidências:** 
+
+<img width="366" height="265" alt="image" src="https://github.com/user-attachments/assets/a47677be-8628-4e05-b3e9-1426d806a065" />
+
+<img width="450" height="335" alt="image" src="https://github.com/user-attachments/assets/92a09afd-2f32-4d18-994a-75a5c86cfa02" />
+
 
 **Observações:** Navegação intuitiva agregando valor à experiência do usuário (UX).
 
@@ -1038,7 +1112,10 @@
 
 **Status:** Aprovado
 
-**Evidências:** 4 cards mostrando serviços da região.
+**Evidências:** 
+
+<img width="450" height="140" alt="image" src="https://github.com/user-attachments/assets/57b7af17-88cd-4275-803c-d8052acf9742" />
+
 
 **Observações:** Recurso útil. Pode ser aprimorado futuramente com geolocalização em tempo real.
 
@@ -1074,7 +1151,19 @@
 
 **Status:** Aprovado
 
-**Evidências:** Contador exibindo indicações como (8 resultados) e (2 resultados).
+**Evidências:** 
+
+<img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/29b5eb7f-35e5-465a-87d2-06622de1fdbb" />
+
+<img width="450" height="189" alt="image" src="https://github.com/user-attachments/assets/e08b1376-dc07-4845-9a3d-784496b93618" />
+
+<img width="450" height="220" alt="image" src="https://github.com/user-attachments/assets/6530a614-05ec-40cc-954a-37e3780887c5" />
+
+<img width="450" height="247" alt="image" src="https://github.com/user-attachments/assets/832b9788-8b96-4e69-95be-3f944d16832c" />
+
+<img width="450" height="189" alt="image" src="https://github.com/user-attachments/assets/bba4198c-a211-4c94-857e-6720c95004a3" />
+
+
 
 **Observações:** Feedback quantitativo instantâneo para o usuário.
 
