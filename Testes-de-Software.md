@@ -864,17 +864,17 @@
 
 **Evidências:** 
 
-<img width="450" height="235" alt="image" src="https://github.com/user-attachments/assets/5c903544-463e-4539-aadd-52e41521fd28" />
+1. <img width="450" height="235" alt="image" src="https://github.com/user-attachments/assets/5c903544-463e-4539-aadd-52e41521fd28" />
 
-<img width="450" height="162" alt="image" src="https://github.com/user-attachments/assets/447b6d3e-241e-4ff8-81f6-4be78d4e2794" />
+1. <img width="450" height="162" alt="image" src="https://github.com/user-attachments/assets/447b6d3e-241e-4ff8-81f6-4be78d4e2794" />
 
-<img width="403" height="128" alt="image" src="https://github.com/user-attachments/assets/89c45843-e9bc-49ab-bbb7-2d7bed1864a2" />
+1. <img width="403" height="128" alt="image" src="https://github.com/user-attachments/assets/89c45843-e9bc-49ab-bbb7-2d7bed1864a2" />
 
-<img width="450" height="192" alt="image" src="https://github.com/user-attachments/assets/fb766fa5-af85-4e74-8938-7d34aa2d4aa1" />
+1. <img width="450" height="192" alt="image" src="https://github.com/user-attachments/assets/fb766fa5-af85-4e74-8938-7d34aa2d4aa1" />
 
-<img width="304" height="227" alt="image" src="https://github.com/user-attachments/assets/34cc6dfd-c9db-4fec-ba6d-d4aa77aaa7a5" />
+1. <img width="304" height="227" alt="image" src="https://github.com/user-attachments/assets/34cc6dfd-c9db-4fec-ba6d-d4aa77aaa7a5" />
 
-<img width="450" height="244" alt="image" src="https://github.com/user-attachments/assets/2e8597a7-286c-43ae-9611-d150c700e2bd" />
+1. <img width="450" height="244" alt="image" src="https://github.com/user-attachments/assets/2e8597a7-286c-43ae-9611-d150c700e2bd" />
 
 
 **Observações:** Botões contam com estados de loading e hover adequados, acompanhados de toasts informativos.
@@ -1153,15 +1153,15 @@
 
 **Evidências:** 
 
-<img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/29b5eb7f-35e5-465a-87d2-06622de1fdbb" />
+1. <img width="300" height="175" alt="image" src="https://github.com/user-attachments/assets/29b5eb7f-35e5-465a-87d2-06622de1fdbb" />
 
-<img width="450" height="189" alt="image" src="https://github.com/user-attachments/assets/e08b1376-dc07-4845-9a3d-784496b93618" />
+1. <img width="450" height="189" alt="image" src="https://github.com/user-attachments/assets/e08b1376-dc07-4845-9a3d-784496b93618" />
 
-<img width="450" height="220" alt="image" src="https://github.com/user-attachments/assets/6530a614-05ec-40cc-954a-37e3780887c5" />
+1. <img width="450" height="220" alt="image" src="https://github.com/user-attachments/assets/6530a614-05ec-40cc-954a-37e3780887c5" />
 
-<img width="450" height="247" alt="image" src="https://github.com/user-attachments/assets/832b9788-8b96-4e69-95be-3f944d16832c" />
+1. <img width="450" height="247" alt="image" src="https://github.com/user-attachments/assets/832b9788-8b96-4e69-95be-3f944d16832c" />
 
-<img width="450" height="189" alt="image" src="https://github.com/user-attachments/assets/bba4198c-a211-4c94-857e-6720c95004a3" />
+1. <img width="450" height="189" alt="image" src="https://github.com/user-attachments/assets/bba4198c-a211-4c94-857e-6720c95004a3" />
 
 
 
@@ -1199,9 +1199,30 @@
 
 **Status:** Aprovado
 
-**Evidências:** Evidências 1 a 5 anexadas (capturas do menu de Gestão, caixa de mensagens e menu de Empresa).
+**Evidências:** 
 
-**Observações:** 1. Na barra vertical de navegação à esquerda, especificamente no perfil de Gestão, os símbolos dos profissionais e usuários comuns não aparecem.  2. Ao enviar mensagens para outros usuários no perfil da empresa, o espaço que contém a barra de mensagens e o botão de enviar ficam parcialmente fora da tela (ocorre especificamente no perfil Carlos Silva e no perfil profissional de João Pedro).  3. Na parte de mensagens do usuário comum, não aparece a barra de enviar mensagens, não sendo possível realizar a ação, a não ser que se apague as mensagens já enviadas.  4. Na barra de navegação lateral esquerda no perfil de empresa, a parte de anúncios não tem símbolo.  5. Caso na parte de contatos do usuário comum e no perfil da empresa, se envie uma mensagem e ela for mais longa, ela vai para fora da tela e não fica alinhada no espaço da mensagem.
+1. <img width="272" height="310" alt="image" src="https://github.com/user-attachments/assets/a02395b8-d270-42db-bc28-4203a377b35a" />
+
+1. <img width="503" height="149" alt="image" src="https://github.com/user-attachments/assets/dcdc6a99-ef98-438a-a60d-25d11ef21afa" />
+
+1. <img width="614" height="365" alt="image" src="https://github.com/user-attachments/assets/e9cb6582-6380-4e1a-9af3-855f8dc6cb67" />
+
+1. <img width="377" height="538" alt="image" src="https://github.com/user-attachments/assets/a80d59c8-4b5f-461c-8f6e-3b8c018e8594" />
+
+1. <img width="631" height="355" alt="image" src="https://github.com/user-attachments/assets/9d18b02d-da61-4f96-9b3d-4c232f9a6926" />
+
+
+**Observações:** 
+
+1. Na barra vertical de navegação à esquerda, especificamente no perfil de Gestão, os símbolos dos profissionais e usuários comuns não aparecem.  
+
+2. Ao enviar mensagens para outros usuários no perfil da empresa, o espaço que contém a barra de mensagens e o botão de enviar ficam parcialmente fora da tela (ocorre especificamente no perfil Carlos Silva e no perfil profissional de João Pedro).  
+
+3. Na parte de mensagens do usuário comum, não aparece a barra de enviar mensagens, não sendo possível realizar a ação, a não ser que se apague as mensagens já enviadas.  
+
+4. Na barra de navegação lateral esquerda no perfil de empresa, a parte de anúncios não tem símbolo.  
+
+5. Caso na parte de contatos do usuário comum e no perfil da empresa, se envie uma mensagem e ela for mais longa, ela vai para fora da tela e não fica alinhada no espaço da mensagem.
 
 ## **Código do Teste:** CT-UI-02
 
@@ -1235,7 +1256,24 @@
 
 **Status:** Reprovado
 
-**Evidências:** Evidências 1 a 5 (omissão de contatos e horários no tablet/celular; compressão nos cards de planos; corte na tela de filtros; ocultação da barra de busca no topo; ocultação das opções do canto superior direito).
+**Evidências:** 
+
+1. <img width="192" height="438" alt="image" src="https://github.com/user-attachments/assets/a81602a7-744e-4af3-a1f9-a6501aedefee" />
+
+1. <img width="189" height="320" alt="image" src="https://github.com/user-attachments/assets/882325c4-2c29-4f63-8717-8990dfaae922" />
+
+1. <img width="180" height="296" alt="image" src="https://github.com/user-attachments/assets/43b8105f-6376-4e17-b450-22ee3be624fe" />
+
+1. <img width="296" height="182" alt="image" src="https://github.com/user-attachments/assets/e68bef54-91d6-4db5-870d-953e51b4fe0b" />
+
+1. <img width="303" height="157" alt="image" src="https://github.com/user-attachments/assets/d2b0ee31-db63-4891-b16b-58d9fcdc1772" />
+
+1. <img width="730" height="188" alt="image" src="https://github.com/user-attachments/assets/810da6cc-902c-4c63-896e-9d69def8de68" />
+
+1. <img width="567" height="145" alt="image" src="https://github.com/user-attachments/assets/30e7707d-adcd-4fb2-9365-a681a060858a" />
+
+1. <img width="289" height="88" alt="image" src="https://github.com/user-attachments/assets/c6647a29-bffc-4de2-8a2a-ee489a3709c9" />
+
 
 **Observações:** Como os problemas acontecem em quase todas as telas, não foi colocado todas, mas o suficiente para entender o problema e alguns específicos.
 
