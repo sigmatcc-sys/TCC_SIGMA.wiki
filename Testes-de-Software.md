@@ -1309,7 +1309,10 @@
 
 **Status:** Aprovado com ressalvas
 
-**Evidências:** Evidências 1, 2 e 3 (armazenadas em pasta separada).
+**Evidências:** 
+
+<img width="716" height="180" alt="image" src="https://github.com/user-attachments/assets/3f61a4fc-b634-48c1-9382-cf03efb98c1d" />
+
 
 **Observações:** 1. No perfil do profissional, um serviço não é publicado ao apertar o botão no formulário.  2. No perfil do profissional, do usuário comum e da empresa, as informações pessoais não se alteram ao pressionar o botão de alteração.  3. No perfil do profissional, ao modificar uma publicação e tentar salvar, a tela fica em branco e não é possível fazer nenhuma ação, sendo a única alternativa reiniciar a página.
 
@@ -1345,9 +1348,15 @@
 
 **Status:** Aprovado, com alguns pequenos erros
 
-**Evidências:** Evidências das observações 1, 2, 3 e 4 (salvas em pasta separada).
+**Evidências:** 
 
-**Observações:** 1. No perfil de gestão, ao tentar modificar os dados dos usuários, os campos de E-mail são aceitos sem @, e no de telefone é possível digitar letras.  2. Na parte de perfil dos perfis de empresa, profissional e usuário comum, no campo de e-mail é aceito o envio sem o símbolo @.  3. No campo de função ao publicar um serviço no perfil de profissional, caso o texto seja muito longo, ele extravasa a tela.  4. Em todos os campos de perfil não há restrição para campos vazios, permitindo salvar sem nenhuma informação.
+**Observações:** 
+
+1. No perfil de gestão, ao tentar modificar os dados dos usuários, os campos de E-mail são aceitos sem @, e no de telefone é possível digitar letras.  
+
+2. Na parte de perfil dos perfis de empresa, profissional e usuário comum, no campo de e-mail é aceito o envio sem o símbolo @.  
+
+3. No campo de função ao publicar um serviço no perfil de profissional, caso o texto seja muito longo, ele extravasa a tela. 4. Em todos os campos de perfil não há restrição para campos vazios, permitindo salvar sem nenhuma informação.
 
 ## **Código do Teste:** CT-UI-05
 
