@@ -2,7 +2,7 @@
 
 ## 1. Autenticação e Gerenciamento de Usuários
 
-### Caso de Teste: CT-AUTH-01
+### Caso de Teste: CT-AUTH-01          
 
 ### Caso de Teste: CT-AUTH-02
 
@@ -1634,6 +1634,8 @@
 **Status:** aprovado
 
 **Evidências:** 
+
+
 <img width="383" height="667" alt="image" src="https://github.com/user-attachments/assets/7f320eef-a84f-418a-82d6-8fba92c8f73c" />
 
 **Observações:**Integração via API validada com sucesso pelo runner do sistema, tendo o relatório de execução do agente de testes automatizados indicando "Teste aprovado" e "Nenhum problema encontrado".
@@ -1747,8 +1749,8 @@
 
 **Evidências:**
 
-<img width="1321" height="791" alt="image" src="https://github.com/user-attachments/assets/4d72af22-a687-4351-932a-0aee5d0d3d0a" />
-<img width="1316" height="789" alt="image" src="https://github.com/user-attachments/assets/0d1d600e-81ef-46de-9f1d-8ad525bc0678" />
+<img width="383" height="667" alt="image" src="https://github.com/user-attachments/assets/4d72af22-a687-4351-932a-0aee5d0d3d0a" />
+<img width="383" height="667" alt="image" src="https://github.com/user-attachments/assets/0d1d600e-81ef-46de-9f1d-8ad525bc0678" />
 
 
 **Observações:** Fluxo de atualização de perfil validado na interface.
@@ -1787,7 +1789,7 @@
 
 **Evidências:** 
 
-<img width="1315" height="760" alt="image" src="https://github.com/user-attachments/assets/9829d4f2-7b9e-4f82-b866-aa86c0973293" />
+<img width="383" height="667" alt="image" src="https://github.com/user-attachments/assets/9829d4f2-7b9e-4f82-b866-aa86c0973293" />
 
 **Observações:** Nenhuma.
 
@@ -1825,7 +1827,7 @@
 
 **Evidências:** 
 
-<img width="1363" height="781" alt="image" src="https://github.com/user-attachments/assets/95addafa-703d-4d8d-9379-5760a7a1a948" />
+<img width="383" height="667" alt="image" src="https://github.com/user-attachments/assets/95addafa-703d-4d8d-9379-5760a7a1a948" />
 
 **Observações:** Nenhuma.
 
