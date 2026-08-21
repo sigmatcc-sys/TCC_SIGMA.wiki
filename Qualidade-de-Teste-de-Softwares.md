@@ -56,6 +56,8 @@ Aprovado
 
 ## Evidências
 
+<img width="886" height="404" alt="image" src="https://github.com/user-attachments/assets/288c4ef9-9740-42ea-93ae-1e321c54bcaf" />
+
 ## Observações
 
 A Landing Page também possui o botão de alteração de tema.
@@ -117,6 +119,8 @@ O código define o card de Empresas com a rota /auth/company. A rota está cadas
 Aprovado
 
 ## Evidências
+
+<img width="886" height="409" alt="image" src="https://github.com/user-attachments/assets/7547e768-b9c9-4516-8e53-cc448c4f4977" />
 
 ## Observações
 
@@ -184,6 +188,11 @@ Aprovado
 
 ## Evidências
 
+<img width="886" height="407" alt="image" src="https://github.com/user-attachments/assets/c761bf62-0368-43cf-bc0a-ae791fe5e308" />
+
+<img width="886" height="405" alt="image" src="https://github.com/user-attachments/assets/48b3903e-f4a8-4cd6-b9cb-c28273927950" />
+
+
 ## Observações
 
 O código ainda não realiza autenticação real. A própria implementação informa que a validação por API e banco será adicionada posteriormente.
@@ -243,6 +252,11 @@ Os campos de e-mail e senha possuem o atributo required.
 Aprovado
 
 ## Evidências
+
+<img width="886" height="406" alt="image" src="https://github.com/user-attachments/assets/3c3c09d1-3cd5-4305-8032-930e593a311a" />
+
+<img width="886" height="404" alt="image" src="https://github.com/user-attachments/assets/ea3ebf8d-3b2e-4e76-bfd9-261cb8b525e7" />
+
 
 ## Observações
 
@@ -305,6 +319,11 @@ O componente AuthLogin possui o estado showPassword e alterna o tipo do campo en
 Aprovado
 
 ## Evidências
+
+<img width="886" height="406" alt="image" src="https://github.com/user-attachments/assets/50340761-3a64-442c-98b0-8ce1c1e38018" />
+
+<img width="886" height="406" alt="image" src="https://github.com/user-attachments/assets/2293e767-4bae-4d7a-9d45-f7fa247bfd30" />
+
 
 ## Observações
 
@@ -382,6 +401,9 @@ Reprovado
 
 ## Evidências
 
+<img width="886" height="401" alt="image" src="https://github.com/user-attachments/assets/c18289c0-94d7-4af3-8cd4-6cae9f704c33" />
+
+
 ## Observações
 
 É necessário implementar a comunicação com o backend para que o cadastro seja efetivamente realizado.
@@ -439,6 +461,11 @@ O formulário é submetido e a função handleSubmit() apenas registra uma mensa
 Reprovado
 
 ## Evidências
+
+<img width="886" height="404" alt="image" src="https://github.com/user-attachments/assets/b461ba7e-8348-48c2-a609-d088a1cf855d" />
+
+<img width="886" height="406" alt="image" src="https://github.com/user-attachments/assets/fd3d676e-05eb-436e-9f68-9445d59b16a0" />
+
 
 ## Observações
 
@@ -506,6 +533,11 @@ Reprovado
 
 ## Evidências
 
+<img width="886" height="407" alt="image" src="https://github.com/user-attachments/assets/1cf6bf5e-1d0e-48a8-9ad5-c5c529f070da" />
+
+<img width="886" height="404" alt="image" src="https://github.com/user-attachments/assets/5e55a700-c680-4c19-8dc3-7e31d2ca746a" />
+
+
 ## Observações
 
 A autenticação administrativa precisa ser implementada antes que essa funcionalidade possa ser considerada concluída.
@@ -568,6 +600,11 @@ Aprovado
 
 ## Evidências
 
+<img width="886" height="406" alt="image" src="https://github.com/user-attachments/assets/3a440d74-f83b-4bbe-8207-7d386025ec91" />
+
+<img width="886" height="408" alt="image" src="https://github.com/user-attachments/assets/3088a73c-2567-4658-ba4b-07cef80b42b1" />
+
+
 ## Observações
 
 O tema inicial é dark quando não existe preferência salva.
@@ -623,6 +660,11 @@ A função handleLogout() executa navigate("/").
 Aprovado
 
 ## Evidências
+
+<img width="886" height="404" alt="image" src="https://github.com/user-attachments/assets/48d34ab3-2c84-4252-8651-6177452cd70d" />
+
+<img width="886" height="405" alt="image" src="https://github.com/user-attachments/assets/4fe7bf4d-3236-42c9-93e1-0f013a047b2f" />
+
 
 ## Observações
 
@@ -686,6 +728,9 @@ Reprovado
 
 ## Evidências
 
+<img width="886" height="438" alt="image" src="https://github.com/user-attachments/assets/86fe2f90-1670-417f-b677-1e6e54434e88" />
+
+
 ## Observações
 
 É necessário criar a página/rota /professional-dashboard ou alterar o redirecionamento para uma rota existente.
@@ -745,6 +790,9 @@ Entretanto, não existe uma rota /user-dashboard cadastrada no main.jsx.
 Reprovado
 
 ## Evidências
+
+<img width="886" height="438" alt="image" src="https://github.com/user-attachments/assets/d22bd425-6227-4aaa-8548-6486839b6978" />
+
 
 ## Observações
 
@@ -828,6 +876,19 @@ Reprovado
 
 ## Evidências
 
+<img width="886" height="411" alt="image" src="https://github.com/user-attachments/assets/b30c4874-182e-4f14-9945-99b6c9ced3df" />
+
+<img width="886" height="441" alt="image" src="https://github.com/user-attachments/assets/6d8d6a76-a04f-4679-b102-44493313e296" />
+
+<img width="886" height="437" alt="image" src="https://github.com/user-attachments/assets/31cca844-5887-4975-be2c-825257d5fa28" />
+
+<img width="886" height="437" alt="image" src="https://github.com/user-attachments/assets/84c12b76-ebc0-46f5-9f7d-a69419b966fd" />
+
+<img width="886" height="437" alt="image" src="https://github.com/user-attachments/assets/d43426ee-ded2-4c1f-bb79-e9072e776b20" />
+
+<img width="886" height="438" alt="image" src="https://github.com/user-attachments/assets/a97739fd-bc93-481c-a22d-2fcd20148a12" />
+
+
 ## Observações
 
 O menu visual está implementado, mas as páginas correspondentes ainda não estão disponíveis nas rotas da aplicação.
@@ -886,6 +947,9 @@ Aprovado
 
 ## Evidências
 
+<img width="886" height="409" alt="image" src="https://github.com/user-attachments/assets/ee4c5e02-47fb-40ab-9657-a60df94b0b66" />
+
+
 ## Observações
 
 A validação é feita pelo mecanismo nativo do HTML.
@@ -941,10 +1005,6 @@ O ThemeContext recupera o valor através de localStorage.getItem("theme") e salv
 ## Status
 
 Aprovado
-
-## Evidências
-
-Print do tema antes e depois do recarregamento.
 
 ## Observações
 
