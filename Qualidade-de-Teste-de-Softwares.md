@@ -329,9 +329,9 @@ Aprovado
 
 A funcionalidade também possui aria-label para indicar a ação do botão.
 
-# CT-009 — Alteração de tema
+# CT-006 — Alteração de tema
 
-Código do Teste: CT-009
+Código do Teste: CT-006
 
 Nome do Teste: Validar alternância entre tema claro e escuro
 
@@ -396,9 +396,9 @@ Aprovado
 
 O tema inicial é dark quando não existe preferência salva.
 
-# CT-010 — Logout da empresa
+# CT-007 — Logout da empresa
 
-Código do Teste: CT-010
+Código do Teste: CT-007
 
 Nome do Teste: Validar saída do painel empresarial
 
@@ -457,13 +457,13 @@ Aprovado
 
 O código possui um comentário indicando que posteriormente deverá ser realizada a limpeza da sessão/token.
 
-# CT-014 — Validação do formato de e-mail
+# CT-008 — Validação do formato de e-mail
 
-Código do Teste: CT-014
+Código do Teste: CT-008
 
 Nome do Teste: Validar preenchimento de e-mail inválido
 
-Responsável: Marcus Oliver
+Responsável: Lucas Godoy
 
 Data do Teste: 19/08/2026
 
@@ -518,13 +518,13 @@ Aprovado
 
 A validação é feita pelo mecanismo nativo do HTML.
 
-# CT-015 — Persistência do tema
+# CT-009 — Persistência do tema
 
-Código do Teste: CT-015
+Código do Teste: CT-009
 
 Nome do Teste: Validar persistência da preferência de tema
 
-Responsável: Marcus Oliver
+Responsável: Lucas Godoy
 
 Data do Teste: 19/08/2026
 
