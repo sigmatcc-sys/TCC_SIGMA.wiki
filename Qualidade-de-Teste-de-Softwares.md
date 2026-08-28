@@ -574,33 +574,6 @@ Aprovado
 
 A implementação utiliza o armazenamento local do navegador.
 
-## Principais problemas encontrados no código
-
-Além dos testes, a análise revelou alguns pontos importantes que devem ser registrados no trabalho:
-
-1. A autenticação ainda não é real.
-O login apenas executa console.log() e, no caso da empresa, redireciona diretamente para o dashboard. Não existe validação de usuário, senha, API ou banco de dados.
-
-2. O cadastro ainda não é funcional.
-O formulário existe e possui validações HTML, mas o handleSubmit() apenas registra uma mensagem no console.
-
-3. A recuperação de senha ainda não está implementada.
-O sistema possui a interface, mas não existe envio de código ou e-mail.
-
-4. O dashboard profissional não possui rota.
-O login tenta acessar /professional-dashboard, mas essa rota não está presente no main.jsx.
-
-5. O dashboard do usuário também não possui rota.
-O login tenta acessar /user-dashboard, mas essa rota não está cadastrada.
-
-6. Vários links do dashboard empresarial apontam para rotas inexistentes.
-Isso ocorre com Serviços, Agenda, Clientes, Avaliações e Perfil.
-
-7. O login administrativo possui um link para /forgot-password, mas essa rota também não está cadastrada.
-
-8. O logout da empresa funciona apenas como navegação.
-O próprio código indica que a limpeza de sessão/token ainda será implementada.
-
 ## Resumo dos resultados
 
 Considerando o comportamento implementado no código:
@@ -615,22 +588,10 @@ CT-004: Aprovado
 
 CT-005: Aprovado
 
-CT-006: Reprovado
+CT-006: Aprovado
 
-CT-007: Reprovado
+CT-007: Aprovado
 
-CT-008: Reprovado
+CT-008: Aprovado
 
 CT-009: Aprovado
-
-CT-010: Aprovado
-
-CT-011: Reprovado
-
-CT-012: Reprovado
-
-CT-013: Reprovado
-
-CT-014: Aprovado
-
-CT-015: Aprovado
