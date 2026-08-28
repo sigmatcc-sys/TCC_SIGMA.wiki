@@ -132,7 +132,7 @@ Código do Teste: CT-003
 
 Nome do Teste: Validar acesso ao login da empresa
 
-Responsável: Marcus Oliver
+Responsável: Luiz Guilherme
 
 Data do Teste: 19/08/2026
 
@@ -203,7 +203,7 @@ Código do Teste: CT-004
 
 Nome do Teste: Validar obrigatoriedade dos campos de login
 
-Responsável: Marcus Oliver
+Responsável: Phelipe Gabriel
 
 Data do Teste: 19/08/2026
 
@@ -268,7 +268,7 @@ Código do Teste: CT-005
 
 Nome do Teste: Validar exibição e ocultação da senha
 
-Responsável: Marcus Oliver
+Responsável: Phelipe Gabriel
 
 Data do Teste: 19/08/2026
 
@@ -335,7 +335,7 @@ Código do Teste: CT-006
 
 Nome do Teste: Validar alternância entre tema claro e escuro
 
-Responsável: Marcus Oliver
+Responsável: Pedro Nunes
 
 Data do Teste: 19/08/2026
 
@@ -402,7 +402,7 @@ Código do Teste: CT-007
 
 Nome do Teste: Validar saída do painel empresarial
 
-Responsável: Marcus Oliver
+Responsável: Pedro Nunes
 
 Data do Teste: 19/08/2026
 
