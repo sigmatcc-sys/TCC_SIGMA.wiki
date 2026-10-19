@@ -118,3 +118,136 @@ A aplicação da categoria *Spoofing* do modelo STRIDE ao SIGMA permitiu identif
 A existência de funcionalidades destinadas a usuários, empresas, profissionais e administradores torna necessária a validação adequada das identidades e das permissões durante a execução das operações. Além disso, a comunicação entre React, PHP e MariaDB exige mecanismos que impeçam a utilização indevida de identificadores e o acesso não autorizado às informações armazenadas.
 
 Dessa forma, a modelagem de ameaças contribui para orientar a identificação de possíveis vulnerabilidades e o aprimoramento dos mecanismos de segurança do SIGMA, buscando fortalecer a autenticidade das contas, a proteção das informações e a confiabilidade das operações realizadas na plataforma.
+
+
+## 6. T — Tampering (Adulteração de Dados)
+
+O *Tampering* consiste na modificação não autorizada de informações pertencentes a um sistema, podendo ocorrer durante a transmissão, o processamento ou o armazenamento dos dados. Essa ameaça pode envolver a alteração de parâmetros enviados ao servidor, a manipulação de registros armazenados no banco de dados ou a modificação indevida de informações utilizadas pela aplicação.
+
+A principal propriedade de segurança relacionada a essa ameaça é a integridade, responsável por garantir que as informações permaneçam corretas, consistentes e protegidas contra alterações não autorizadas.
+
+No SIGMA, a adulteração de dados representa um risco relevante, pois modificações indevidas podem comprometer informações cadastrais, anúncios, avaliações, mensagens e registros administrativos. Dessa forma, é necessário analisar os mecanismos de validação e autorização utilizados durante as operações realizadas na plataforma.
+
+### 6.1. Análise do cadastro e da atualização de perfis
+
+O SIGMA disponibiliza funcionalidades destinadas ao cadastro e à atualização de informações de usuários, empresas e profissionais. Essas operações permitem registrar e modificar dados relacionados às contas existentes na plataforma.
+
+A ameaça de *Tampering* pode ocorrer caso um indivíduo manipule os parâmetros enviados ao servidor para alterar informações que não possui autorização para modificar.
+
+Por exemplo, uma requisição destinada à atualização de um perfil pode conter identificadores e campos que determinam qual registro será modificado. Caso esses valores não sejam verificados adequadamente, um usuário poderá tentar substituir o identificador de sua própria conta pelo de outro participante.
+
+Para reduzir esse risco, o servidor deve validar os dados recebidos, verificar a identidade do solicitante e confirmar se ele possui autorização para modificar o registro indicado.
+
+Também é importante restringir os campos que podem ser atualizados, impedindo alterações indevidas em informações relacionadas a permissões e identificadores internos.
+
+### 6.2. Análise da criação e edição de anúncios
+
+O SIGMA permite que empresas e profissionais publiquem e gerenciem anúncios relacionados aos serviços oferecidos. Essas operações envolvem informações como título, descrição, categoria, localização e valores.
+
+A adulteração de dados pode ocorrer quando um indivíduo modifica parâmetros de uma requisição para alterar anúncios pertencentes a terceiros ou inserir informações que não correspondem às regras estabelecidas pela aplicação.
+
+Outra possibilidade envolve a manipulação de valores enviados pelos formulários. Mesmo que a interface apresente restrições para determinados campos, essas validações podem ser contornadas por meio de requisições modificadas.
+
+Por esse motivo, é necessário que o *back-end* valide os tipos de dados, os formatos permitidos e os limites estabelecidos para os campos recebidos.
+
+Além disso, as operações de edição e exclusão devem verificar se o anúncio pertence à empresa ou ao profissional autenticado, impedindo modificações realizadas por contas não autorizadas.
+
+### 6.3. Análise do sistema de avaliações
+
+O SIGMA disponibiliza um mecanismo de avaliações que permite aos usuários registrar opiniões e classificações sobre os serviços apresentados na plataforma.
+
+Essas informações são utilizadas para apresentar avaliações e calcular indicadores relacionados aos anúncios ou aos prestadores de serviços.
+
+Uma tentativa de *Tampering* pode envolver a alteração indevida da nota atribuída, a modificação de avaliações pertencentes a outros usuários ou o envio de valores fora dos limites permitidos pelo sistema.
+
+Embora a interface apresente opções de classificação, a integridade dessas informações depende da validação realizada pelo servidor.
+
+Nesse contexto, é necessário garantir que as notas estejam dentro do intervalo estabelecido, de uma a cinco estrelas, e que a edição das avaliações seja permitida somente aos usuários responsáveis por seus registros, ressalvadas eventuais ações administrativas autorizadas.
+
+Também é importante assegurar que os indicadores apresentados sejam calculados com base nos registros válidos armazenados no banco de dados, evitando que valores manipulados na interface comprometam os resultados exibidos.
+
+### 6.4. Análise do sistema de mensagens
+
+O SIGMA apresenta funcionalidades de comunicação interna, permitindo que usuários estabeleçam contato com empresas e profissionais por meio de conversas vinculadas às contas cadastradas.
+
+O funcionamento desse recurso envolve o envio, o armazenamento e a recuperação de mensagens, utilizando informações relacionadas aos participantes e ao conteúdo das conversas.
+
+Uma ameaça de *Tampering* pode ocorrer caso um indivíduo manipule identificadores enviados nas requisições para modificar o remetente, alterar o destinatário ou interferir em registros pertencentes a outras conversas.
+
+Para prevenir essas situações, é necessário verificar se o participante autenticado integra a conversa solicitada e se possui autorização para executar a operação.
+
+O servidor também deve validar as informações recebidas e impedir que parâmetros controlados pelo cliente sejam utilizados como única referência para determinar a autoria das mensagens.
+
+Essas medidas contribuem para preservar a integridade dos registros e evitar alterações indevidas nas informações relacionadas à comunicação entre os participantes.
+
+### 6.5. Análise das requisições entre React e PHP
+
+A comunicação entre as interfaces React e o servidor PHP do SIGMA ocorre por meio de requisições utilizadas para realizar operações no sistema.
+
+Durante essa comunicação, são transmitidos parâmetros relacionados a cadastros, perfis, anúncios, avaliações e mensagens. Esses dados podem ser modificados antes de chegar ao servidor, independentemente das restrições presentes na interface.
+
+Uma tentativa de *Tampering* pode envolver a alteração de identificadores, valores numéricos, campos de formulários ou parâmetros utilizados para determinar a operação solicitada.
+
+Por esse motivo, todas as informações recebidas pelo *back-end* devem ser consideradas potencialmente manipuláveis e submetidas a procedimentos de validação.
+
+É necessário verificar os tipos de dados, os campos obrigatórios, os valores permitidos e as permissões relacionadas à operação.
+
+Também se recomenda utilizar consultas parametrizadas por meio do PDO, reduzindo os riscos de manipulação das instruções SQL por entradas indevidas.
+
+A utilização de mecanismos de comunicação protegidos, como HTTPS, também é importante para reduzir riscos de interceptação e alteração dos dados durante a transmissão.
+
+### 6.6. Análise da integridade do banco de dados MariaDB
+
+O MariaDB é utilizado pelo SIGMA para armazenar informações relacionadas às contas, aos anúncios, às avaliações, aos favoritos, às mensagens e aos demais registros da aplicação.
+
+A integridade dessas informações é essencial para garantir o funcionamento correto das funcionalidades disponibilizadas.
+
+A ameaça de *Tampering* pode ocorrer caso um indivíduo obtenha acesso indevido às operações do banco de dados ou explore falhas de validação para modificar registros sem autorização.
+
+Para reduzir esses riscos, recomenda-se estabelecer permissões específicas para as contas utilizadas na conexão com o banco de dados, restringindo as operações aos recursos necessários para o funcionamento da aplicação.
+
+Também é importante utilizar chaves primárias, chaves estrangeiras e restrições de integridade para preservar a consistência dos relacionamentos entre as tabelas.
+
+Operações que dependam de múltiplas alterações relacionadas devem utilizar transações quando necessário, evitando que falhas parciais comprometam a consistência dos registros.
+
+Além disso, a manutenção de cópias de segurança contribui para a recuperação das informações em situações de corrupção, exclusão acidental ou alterações indevidas.
+
+### 6.7. Análise das funcionalidades administrativas
+
+O SIGMA disponibiliza interfaces administrativas destinadas ao gerenciamento de usuários, empresas, profissionais e outras informações da plataforma.
+
+Essas funcionalidades representam pontos importantes na análise de *Tampering*, pois envolvem operações que podem modificar registros pertencentes a diferentes participantes.
+
+Caso os mecanismos de autorização sejam inadequados, um indivíduo poderá tentar executar operações administrativas sem possuir as permissões necessárias.
+
+Para evitar esse comportamento, o servidor deve verificar a identidade e os privilégios do solicitante antes de permitir a execução de ações restritas.
+
+Também é recomendável registrar operações administrativas relevantes, incluindo informações sobre o responsável, o momento da alteração e os registros afetados.
+
+Esses procedimentos contribuem para a rastreabilidade das alterações e facilitam a identificação de possíveis modificações indevidas.
+
+## 7. Medidas de prevenção e mitigação
+
+Com base na análise das funcionalidades do SIGMA, são recomendadas medidas destinadas à proteção da integridade dos dados e à prevenção de modificações não autorizadas.
+
+- **Validação no servidor:** verificar os dados recebidos pelo PHP, independentemente das restrições presentes nas interfaces React.
+- **Controle de autorização:** confirmar se o usuário autenticado possui permissão para modificar o registro solicitado.
+- **Consultas parametrizadas:** utilizar instruções SQL preparadas com PDO para reduzir o risco de injeção de comandos.
+- **Restrições de integridade:** utilizar chaves e regras no MariaDB para preservar a consistência dos registros.
+- **Proteção das requisições:** utilizar HTTPS e mecanismos adequados de proteção contra requisições não autorizadas, incluindo CSRF quando aplicável.
+- **Validação de avaliações:** restringir as classificações aos valores permitidos e impedir alterações indevidas em avaliações de terceiros.
+- **Proteção dos anúncios:** verificar a titularidade antes de permitir operações de edição ou exclusão.
+- **Segurança das mensagens:** validar a participação dos usuários nas conversas e a autoria dos registros.
+- **Registro de operações:** manter informações de auditoria sobre alterações relevantes realizadas no sistema.
+- **Cópias de segurança:** realizar procedimentos de *backup* e testar a recuperação das informações.
+- **Testes de integridade:** verificar o comportamento da aplicação diante de parâmetros modificados, entradas inválidas e tentativas de alteração de registros não autorizados.
+
+Essas medidas devem ser avaliadas durante a análise do código-fonte e o funcionamento da aplicação, permitindo identificar quais controles já estão implementados e quais necessitam de aprimoramento.
+
+## 8. Conclusão
+
+A análise da categoria *Tampering* do modelo STRIDE permitiu identificar possíveis ameaças relacionadas à integridade das informações processadas e armazenadas pelo SIGMA. As funcionalidades de cadastro, gerenciamento de perfis, publicação de anúncios, avaliações, mensagens e administração representam operações que exigem mecanismos adequados de validação e autorização.
+
+A integração entre React, PHP e MariaDB torna fundamental a aplicação de verificações no servidor, o controle das permissões e a utilização de mecanismos que preservem a consistência dos registros. A validação das requisições, as consultas parametrizadas e as restrições de integridade do banco de dados constituem medidas importantes para reduzir os riscos de modificações não autorizadas.
+
+Dessa forma, a aplicação do STRIDE contribui para orientar o aperfeiçoamento dos mecanismos de segurança do SIGMA, permitindo estabelecer medidas preventivas voltadas à proteção dos dados, à confiabilidade das operações e à manutenção da integridade das informações utilizadas pela plataforma.
