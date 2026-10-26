@@ -1,4 +1,4 @@
-# Modelagem de Ameaças STRIDE — Spoofing
+# Modelagem de Ameaças STRIDE 
 
 ## 1. O que é o modelo de ameaças STRIDE
 
