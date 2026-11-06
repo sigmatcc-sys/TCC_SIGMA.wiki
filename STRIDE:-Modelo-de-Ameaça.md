@@ -251,3 +251,218 @@ A análise da categoria *Tampering* do modelo STRIDE permitiu identificar possí
 A integração entre React, PHP e MariaDB torna fundamental a aplicação de verificações no servidor, o controle das permissões e a utilização de mecanismos que preservem a consistência dos registros. A validação das requisições, as consultas parametrizadas e as restrições de integridade do banco de dados constituem medidas importantes para reduzir os riscos de modificações não autorizadas.
 
 Dessa forma, a aplicação do STRIDE contribui para orientar o aperfeiçoamento dos mecanismos de segurança do SIGMA, permitindo estabelecer medidas preventivas voltadas à proteção dos dados, à confiabilidade das operações e à manutenção da integridade das informações utilizadas pela plataforma.
+
+
+## 9. R — Repudiation (Repúdio)
+
+O *Repudiation* representa uma ameaça na qual um usuário ou sistema pode negar a execução de determinada operação devido à inexistência ou insuficiência de evidências que comprovem sua realização.
+
+Essa ameaça está diretamente relacionada à rastreabilidade e à responsabilização das ações. Um sistema que não registra adequadamente as operações executadas pode apresentar dificuldades para identificar quem realizou determinada alteração, quando ela ocorreu e quais informações foram modificadas.
+
+No SIGMA, o repúdio representa um risco relevante devido à existência de funcionalidades que permitem a publicação de anúncios, o envio de mensagens, a realização de avaliações e o gerenciamento de informações pessoais e empresariais.
+
+Por exemplo, uma empresa poderá negar ter alterado as informações de um anúncio, enquanto um usuário poderá contestar a autoria de uma avaliação publicada. Caso a plataforma não mantenha registros suficientes, poderá ser difícil esclarecer essas situações.
+
+A análise considera, portanto, os mecanismos responsáveis pelo registro das atividades e a possibilidade de recuperar evidências confiáveis sobre as operações realizadas.
+
+### 9.1. Análise da autenticação e identificação das operações
+
+**Figura 1 — Tela de autenticação do SIGMA.**
+
+*Inserir captura da tela AuthLogin.*
+
+Fonte: Autoria Própria (2026).
+
+A Figura 1 apresenta a interface de autenticação do SIGMA, responsável por permitir o acesso dos usuários às funcionalidades da plataforma.
+
+O processo de *login* estabelece uma identidade autenticada que poderá ser utilizada para associar as operações realizadas à respectiva conta. Essa associação é importante para reduzir os riscos de repúdio, pois permite identificar qual usuário estava autenticado durante determinada atividade.
+
+Entretanto, a autenticação não comprova isoladamente a autoria de todas as ações posteriores. Para que exista rastreabilidade, é necessário que as operações relevantes sejam registradas pelo servidor, associando informações como identificador da conta, data, horário e tipo de operação executada.
+
+Na ausência desses registros, um usuário poderá negar ter realizado determinada alteração, dificultando a verificação dos acontecimentos.
+
+Por esse motivo, recomenda-se analisar se o SIGMA mantém registros das autenticações e se as operações posteriores podem ser vinculadas de maneira confiável às identidades autenticadas.
+
+### 9.2. Análise da criação e gerenciamento de anúncios
+
+**Figura 2 — Tela de gerenciamento de anúncios do SIGMA.**
+
+*Inserir captura da tela CompanyAds ou ProfessionalAds.*
+
+Fonte: Autoria Própria (2026).
+
+A Figura 2 apresenta a interface de gerenciamento de anúncios do SIGMA, utilizada por empresas e profissionais para acompanhar e administrar os serviços divulgados na plataforma.
+
+Essa funcionalidade permite a realização de operações que podem modificar as informações disponibilizadas aos usuários, como criação, edição e exclusão de anúncios.
+
+A ameaça de *Repudiation* ocorre quando uma empresa ou profissional nega ter realizado determinada modificação, especialmente quando essa alteração envolve descrições, valores ou informações relevantes sobre um serviço.
+
+Caso o sistema armazene somente a versão mais recente do anúncio, sem preservar registros das alterações, poderá ser difícil identificar seu conteúdo anterior e o responsável pela modificação.
+
+Para reduzir esse risco, recomenda-se implementar um histórico de auditoria que registre o identificador do anúncio, a conta responsável pela operação, a data, o horário e os campos modificados.
+
+O registro deve ser realizado pelo servidor, impedindo que o próprio usuário determine ou altere livremente as informações utilizadas como evidência.
+
+A existência das funcionalidades de gerenciamento demonstra a possibilidade de modificar anúncios, mas não comprova que o SIGMA mantenha um histórico completo dessas modificações.
+
+### 9.3. Análise do registro de avaliações
+
+**Figura 3 — Tela de avaliações dos usuários do SIGMA.**
+
+*Inserir captura da tela UserEvaluations.*
+
+Fonte: Autoria Própria (2026).
+
+A Figura 3 apresenta a interface de avaliações do SIGMA, por meio da qual os usuários podem consultar e gerenciar avaliações relacionadas aos serviços disponibilizados na plataforma.
+
+A funcionalidade contempla operações de criação e edição de avaliações, permitindo que os usuários registrem suas experiências e modifiquem informações anteriormente publicadas.
+
+O risco de repúdio ocorre quando um usuário nega ter publicado determinada avaliação ou realizado uma alteração em seu conteúdo.
+
+Embora a associação entre uma avaliação e o identificador do usuário contribua para identificar a conta responsável, ela não constitui, isoladamente, um histórico de auditoria completo.
+
+Caso uma avaliação seja modificada e o conteúdo anterior seja substituído sem registro, poderá ser impossível recuperar sua versão original.
+
+Para reduzir essa ameaça, recomenda-se manter registros das operações de criação e edição, incluindo o identificador da conta autenticada, a data, o horário e, quando necessário, as versões anteriores do conteúdo.
+
+Também é importante garantir que esses registros não possam ser modificados diretamente pelos usuários responsáveis pelas avaliações.
+
+Dessa forma, a rastreabilidade contribui para esclarecer possíveis contestações relacionadas à autoria ou à alteração de avaliações.
+
+### 9.4. Análise do envio e armazenamento de mensagens
+
+**Figura 4 — Tela de mensagens do SIGMA.**
+
+*Inserir captura da tela UserMessages, CompanyMessages ou ProfessionalMessages.*
+
+Fonte: Autoria Própria (2026).
+
+A Figura 4 apresenta a interface de mensagens do SIGMA, utilizada para permitir a comunicação interna entre usuários, empresas e profissionais.
+
+A funcionalidade possibilita iniciar conversas, consultar mensagens anteriores e enviar novas mensagens diretamente pela plataforma.
+
+Essa comunicação constitui um ponto relevante para a análise de *Repudiation*, pois envolve interações que podem conter solicitações de serviços, informações comerciais e combinações realizadas entre os participantes.
+
+Uma ameaça ocorre quando um dos envolvidos nega ter enviado determinada mensagem ou informado uma condição durante a conversa.
+
+Para reduzir esse risco, é importante verificar se cada mensagem armazenada possui associação com o remetente autenticado, a conversa correspondente e a data e o horário de envio.
+
+Também é recomendável que o sistema registre possíveis alterações ou exclusões de mensagens, caso essas funcionalidades sejam disponibilizadas, preservando informações suficientes para permitir a auditoria das operações.
+
+Entretanto, o armazenamento de mensagens não garante, por si só, a impossibilidade de repúdio. É necessário verificar a confiabilidade dos registros, sua proteção contra modificações indevidas e os mecanismos de autenticação utilizados durante o envio.
+
+Esses cuidados contribuem para aumentar a rastreabilidade das comunicações realizadas dentro da plataforma, respeitando os princípios de privacidade e proteção de dados.
+
+### 9.5. Análise das alterações de informações de perfil
+
+**Figura 5 — Tela de gerenciamento de perfil do SIGMA.**
+
+*Inserir captura da tela UserProfile, CompanyProfile ou ProfessionalProfile.*
+
+Fonte: Autoria Própria (2026).
+
+A Figura 5 apresenta a interface de gerenciamento de perfil do SIGMA, responsável por permitir que os participantes consultem e atualizem suas informações cadastrais.
+
+As alterações podem envolver dados pessoais, informações de contato e dados relacionados à identificação de empresas e profissionais.
+
+A ameaça de repúdio ocorre quando um usuário nega ter modificado determinada informação ou quando uma alteração indevida não pode ser associada à conta responsável.
+
+Caso o banco de dados mantenha somente as informações atualizadas, sem preservar evidências das modificações, a plataforma poderá apresentar dificuldades para determinar quando determinado dado foi alterado.
+
+Para reduzir esse risco, recomenda-se registrar as operações de atualização, identificando a conta autenticada, os campos modificados e o momento em que a alteração ocorreu.
+
+Em informações sensíveis, também pode ser necessária uma confirmação adicional de identidade antes da execução da operação.
+
+Os registros de auditoria devem evitar o armazenamento desnecessário de informações confidenciais, especialmente senhas e outros dados utilizados para autenticação.
+
+Dessa forma, a implementação de mecanismos de rastreabilidade permite melhorar a identificação das modificações realizadas nos perfis cadastrados.
+
+### 9.6. Análise das operações administrativas
+
+**Figura 6 — Tela de gerenciamento administrativo do SIGMA.**
+
+*Inserir captura da tela ManagerDashboard ou de uma tela administrativa de gerenciamento de contas.*
+
+Fonte: Autoria Própria (2026).
+
+A Figura 6 apresenta uma das interfaces administrativas do SIGMA, utilizadas para acompanhar e gerenciar os registros da plataforma.
+
+A área administrativa possui funcionalidades específicas relacionadas ao gerenciamento dos participantes cadastrados, incluindo usuários, empresas e profissionais.
+
+Essas operações exigem atenção especial quanto ao repúdio, pois as ações realizadas por administradores podem produzir efeitos significativos sobre os registros e o funcionamento do sistema.
+
+Uma ameaça ocorre quando um administrador nega ter executado determinada operação, como modificar informações de um cadastro ou realizar alguma ação administrativa, sem que existam registros capazes de identificar sua autoria.
+
+Para reduzir esse risco, recomenda-se implementar mecanismos de auditoria específicos para as operações administrativas, registrando a identidade autenticada, a ação executada, o registro afetado e o momento da execução.
+
+É importante que os registros de auditoria sejam protegidos contra modificações ou exclusões indevidas, inclusive por usuários com permissões administrativas comuns.
+
+Também é recomendável estabelecer políticas de retenção e acesso aos registros, garantindo que essas informações sejam utilizadas somente para finalidades legítimas de segurança e auditoria.
+
+A existência das interfaces administrativas demonstra a disponibilidade de funcionalidades de gerenciamento, mas não comprova, isoladamente, a implementação de mecanismos que permitam auditar todas as operações.
+
+### 9.7. Análise do registro de operações no PHP e MariaDB
+
+**Figura 7 — Trecho do código relacionado às operações de armazenamento no banco de dados do SIGMA.**
+
+*Inserir captura de um endpoint PHP responsável por criar ou modificar registros e do código de persistência no MariaDB.*
+
+Fonte: Autoria Própria (2026).
+
+A Figura 7 deverá apresentar parte do código-fonte do SIGMA responsável pelo processamento de requisições e armazenamento de informações no banco de dados.
+
+A arquitetura da aplicação utiliza PHP para receber e processar operações encaminhadas pelas interfaces React, enquanto o MariaDB é responsável por armazenar os registros utilizados pelo sistema.
+
+Essa estrutura permite a implementação de mecanismos de auditoria diretamente no servidor, associando cada operação relevante à identidade autenticada.
+
+A ameaça de *Repudiation* ocorre quando uma operação é executada sem que o sistema preserve informações suficientes para comprovar sua realização e identificar a conta responsável.
+
+Para reduzir esse risco, recomenda-se implementar registros de auditoria contendo informações como identificador do evento, conta autenticada, operação realizada, recurso afetado, data, horário e resultado da execução.
+
+Uma estrutura de auditoria pode ser organizada conforme o exemplo a seguir:
+
+| Campo | Finalidade |
+|---|---|
+| `id_log` | Identificar individualmente o registro de auditoria. |
+| `usuario_id` | Identificar a conta responsável pela operação. |
+| `tipo_usuario` | Identificar o perfil utilizado na operação. |
+| `acao` | Registrar a operação executada. |
+| `entidade` | Identificar o tipo de registro afetado. |
+| `registro_id` | Identificar o registro afetado. |
+| `data_hora` | Armazenar a data e o horário da operação. |
+| `resultado` | Indicar se a operação foi concluída ou rejeitada. |
+
+*Exemplo de estrutura recomendada para auditoria, não comprovada como implementada no banco de dados atual do SIGMA.*
+
+Além da criação dos registros, é necessário garantir sua integridade e impedir que usuários comuns possam alterá-los.
+
+O armazenamento dessas informações contribui para a investigação de incidentes e para a identificação de operações contestadas. Entretanto, sua confiabilidade depende da segurança dos mecanismos de autenticação, da geração dos registros e das permissões de acesso ao banco de dados.
+
+## 10. Medidas de prevenção e mitigação
+
+Com base na arquitetura e nas funcionalidades analisadas, recomendam-se as seguintes medidas para reduzir os riscos de *Repudiation* no SIGMA:
+
+- **Registro de auditoria:** armazenar informações sobre operações relevantes realizadas pelos participantes da plataforma, permitindo sua posterior identificação.
+- **Identificação dos responsáveis:** associar cada operação à conta autenticada no servidor, evitando a utilização exclusiva de identificadores fornecidos pelo navegador.
+- **Histórico de alterações:** preservar registros das modificações realizadas em anúncios, avaliações, perfis e outras informações relevantes.
+- **Rastreabilidade das mensagens:** associar as mensagens aos respectivos remetentes, destinatários, conversas e horários de envio.
+- **Auditoria administrativa:** registrar operações executadas pelos administradores, permitindo identificar alterações e ações realizadas sobre os registros da plataforma.
+- **Proteção dos registros:** impedir modificações e exclusões não autorizadas nos históricos de auditoria.
+- **Padronização de horários:** utilizar referências temporais consistentes para facilitar a organização e a correlação dos eventos registrados.
+- **Gerenciamento de sessões:** garantir que as operações sejam associadas a sessões autenticadas e devidamente validadas.
+- **Políticas de retenção:** definir períodos apropriados para armazenamento dos registros, considerando necessidades de segurança, privacidade e legislação aplicável.
+- **Testes de rastreabilidade:** verificar se as operações relevantes produzem registros suficientes para identificar sua execução e investigar possíveis contestações.
+
+Essas medidas devem ser aplicadas de maneira integrada à autenticação e ao controle de acesso. O armazenamento isolado de informações não garante a prevenção do repúdio caso os registros possam ser manipulados ou não estejam associados a identidades confiáveis.
+
+## 11. Conclusão
+
+A análise da categoria *Repudiation* do modelo STRIDE permitiu identificar os principais riscos relacionados à ausência ou insuficiência de registros capazes de comprovar as operações realizadas no SIGMA.
+
+Foram consideradas as funcionalidades de autenticação, gerenciamento de anúncios, avaliações, mensagens, atualização de perfis e administração da plataforma, além dos mecanismos de armazenamento das informações no banco de dados.
+
+A existência de diferentes perfis e operações torna importante a implementação de mecanismos de auditoria que permitam identificar os responsáveis pelas ações executadas. Sem esses controles, alterações em registros e interações entre participantes podem ser contestadas sem que a plataforma disponha de evidências suficientes para esclarecer os acontecimentos.
+
+A utilização de PHP e MariaDB possibilita estruturar mecanismos de rastreabilidade no servidor, incluindo registros de operações, históricos de alterações e informações temporais. Entretanto, sua efetiva implementação e confiabilidade precisam ser confirmadas por meio da análise do código-fonte e de testes.
+
+Dessa forma, a aplicação do STRIDE contribui para orientar melhorias na segurança do SIGMA, fortalecendo a rastreabilidade, a integridade dos registros de auditoria e a capacidade de investigar operações realizadas por usuários, empresas, profissionais e administradores.
