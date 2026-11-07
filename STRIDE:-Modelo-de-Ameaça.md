@@ -28,6 +28,8 @@ No SIGMA, essa ameaça pode comprometer contas de usuários, empresas, profissio
 
 ### 3.1. Análise da tela de login
 
+<img width="1365" height="625" alt="image" src="https://github.com/user-attachments/assets/fe468e1c-27c4-4541-a2c8-23ed3910702f" />
+
 A tela de autenticação do SIGMA permite que os participantes informem suas credenciais para acessar as funcionalidades relacionadas aos respectivos perfis. O processo envolve o envio das informações ao servidor, responsável por verificar os dados e determinar o resultado da autenticação.
 
 Essa interface representa um dos principais pontos de atenção relacionados ao *Spoofing*, uma vez que um indivíduo que obtenha as credenciais legítimas de outra pessoa poderá tentar utilizá-las para acessar indevidamente sua conta.
@@ -38,6 +40,8 @@ Também é importante verificar o gerenciamento das sessões e a proteção das 
 
 ### 3.2. Análise do cadastro de usuários, empresas e profissionais
 
+<img width="1348" height="616" alt="image" src="https://github.com/user-attachments/assets/f02df126-04d1-4e09-b892-479c1d22068e" />
+
 O SIGMA disponibiliza diferentes modalidades de cadastro, permitindo registrar contas de usuários, empresas e profissionais. Durante esse processo, são fornecidas informações utilizadas para identificar os participantes e estabelecer suas respectivas modalidades de acesso.
 
 A ameaça de falsificação de identidade pode ocorrer quando um indivíduo utiliza informações de terceiros para criar contas fraudulentas ou tenta registrar um perfil com dados que não lhe pertencem.
@@ -47,6 +51,8 @@ Nesse contexto, é necessário avaliar a validação dos campos obrigatórios, a
 Além disso, a atribuição das permissões deve ser realizada de maneira controlada pelo servidor, impedindo que a manipulação dos dados enviados durante o cadastro permita a obtenção de privilégios administrativos.
 
 ### 3.3. Análise da autenticação administrativa
+
+<img width="1346" height="611" alt="image" src="https://github.com/user-attachments/assets/892e36d8-ab04-4f96-ade4-18613156ee2d" />
 
 O SIGMA apresenta uma modalidade de autenticação destinada aos administradores, responsáveis pelo acesso às funcionalidades de gerenciamento da plataforma.
 
@@ -72,6 +78,8 @@ A existência das interfaces de recuperação e redefinição de senha demonstra
 
 ### 3.5. Análise das requisições e da identificação dos usuários
 
+<img width="329" height="427" alt="image" src="https://github.com/user-attachments/assets/4cd7aa57-1bd6-4fea-be7a-0fc280765c9e" />
+
 A comunicação entre as interfaces React e o servidor PHP do SIGMA ocorre por meio de requisições utilizadas para consultar, cadastrar, atualizar e gerenciar informações.
 
 Durante essas operações, determinados dados podem identificar o usuário responsável pela solicitação ou o registro que será consultado ou modificado.
@@ -83,6 +91,10 @@ Por esse motivo, a autenticação deve ser verificada pelo servidor, e a autoriz
 Essa verificação é essencial para impedir que a manipulação de parâmetros resulte na utilização indevida da identidade de outro participante.
 
 ### 3.6. Análise dos mecanismos de mensagens e anúncios
+
+<img width="1344" height="611" alt="image" src="https://github.com/user-attachments/assets/88c811d6-1f3f-4db7-9552-537e137c419e" />
+
+<img width="1346" height="608" alt="image" src="https://github.com/user-attachments/assets/18aa5935-3e45-4c26-a687-63c559572d67" />
 
 O SIGMA disponibiliza funcionalidades de comunicação entre usuários, empresas e profissionais, além de recursos destinados à criação e ao gerenciamento de anúncios.
 
@@ -267,11 +279,9 @@ A análise considera, portanto, os mecanismos responsáveis pelo registro das at
 
 ### 9.1. Análise da autenticação e identificação das operações
 
-**Figura 1 — Tela de autenticação do SIGMA.**
+<img width="1346" height="610" alt="image" src="https://github.com/user-attachments/assets/b340a133-ec43-4bc2-b513-acfbe52da5b4" />
 
-*Inserir captura da tela AuthLogin.*
-
-Fonte: Autoria Própria (2026).
+<img width="1344" height="613" alt="image" src="https://github.com/user-attachments/assets/7929327d-f009-4157-aa32-ef6b4e076861" />
 
 A Figura 1 apresenta a interface de autenticação do SIGMA, responsável por permitir o acesso dos usuários às funcionalidades da plataforma.
 
@@ -285,11 +295,9 @@ Por esse motivo, recomenda-se analisar se o SIGMA mantém registros das autentic
 
 ### 9.2. Análise da criação e gerenciamento de anúncios
 
-**Figura 2 — Tela de gerenciamento de anúncios do SIGMA.**
+<img width="1344" height="610" alt="image" src="https://github.com/user-attachments/assets/7072158a-ce0b-480d-8499-34303484fc20" />
 
-*Inserir captura da tela CompanyAds ou ProfessionalAds.*
-
-Fonte: Autoria Própria (2026).
+<img width="1346" height="608" alt="image" src="https://github.com/user-attachments/assets/541503c5-7d4d-4053-ab4c-07937fa02c5f" />
 
 A Figura 2 apresenta a interface de gerenciamento de anúncios do SIGMA, utilizada por empresas e profissionais para acompanhar e administrar os serviços divulgados na plataforma.
 
@@ -307,11 +315,12 @@ A existência das funcionalidades de gerenciamento demonstra a possibilidade de 
 
 ### 9.3. Análise do registro de avaliações
 
-**Figura 3 — Tela de avaliações dos usuários do SIGMA.**
+<img width="1071" height="222" alt="image" src="https://github.com/user-attachments/assets/ba1bb29a-65c1-46d6-b6f0-cb5aeda5dd23" />
 
-*Inserir captura da tela UserEvaluations.*
+<img width="458" height="497" alt="image" src="https://github.com/user-attachments/assets/c2d41de7-1f44-4318-b840-4b37ef9b970f" />
 
-Fonte: Autoria Própria (2026).
+<img width="1067" height="223" alt="image" src="https://github.com/user-attachments/assets/700ae2fd-81ac-489d-9f7e-d7cd82e8af51" />
+
 
 A Figura 3 apresenta a interface de avaliações do SIGMA, por meio da qual os usuários podem consultar e gerenciar avaliações relacionadas aos serviços disponibilizados na plataforma.
 
@@ -331,11 +340,9 @@ Dessa forma, a rastreabilidade contribui para esclarecer possíveis contestaçõ
 
 ### 9.4. Análise do envio e armazenamento de mensagens
 
-**Figura 4 — Tela de mensagens do SIGMA.**
+<img width="808" height="626" alt="image" src="https://github.com/user-attachments/assets/24bc1bd7-b34b-4718-8619-65d8d63e38da" />
 
-*Inserir captura da tela UserMessages, CompanyMessages ou ProfessionalMessages.*
-
-Fonte: Autoria Própria (2026).
+<img width="1064" height="627" alt="image" src="https://github.com/user-attachments/assets/7d79a35b-e850-475a-b79c-734862afc431" />
 
 A Figura 4 apresenta a interface de mensagens do SIGMA, utilizada para permitir a comunicação interna entre usuários, empresas e profissionais.
 
@@ -355,14 +362,6 @@ Esses cuidados contribuem para aumentar a rastreabilidade das comunicações rea
 
 ### 9.5. Análise das alterações de informações de perfil
 
-**Figura 5 — Tela de gerenciamento de perfil do SIGMA.**
-
-*Inserir captura da tela UserProfile, CompanyProfile ou ProfessionalProfile.*
-
-Fonte: Autoria Própria (2026).
-
-A Figura 5 apresenta a interface de gerenciamento de perfil do SIGMA, responsável por permitir que os participantes consultem e atualizem suas informações cadastrais.
-
 As alterações podem envolver dados pessoais, informações de contato e dados relacionados à identificação de empresas e profissionais.
 
 A ameaça de repúdio ocorre quando um usuário nega ter modificado determinada informação ou quando uma alteração indevida não pode ser associada à conta responsável.
@@ -378,14 +377,6 @@ Os registros de auditoria devem evitar o armazenamento desnecessário de informa
 Dessa forma, a implementação de mecanismos de rastreabilidade permite melhorar a identificação das modificações realizadas nos perfis cadastrados.
 
 ### 9.6. Análise das operações administrativas
-
-**Figura 6 — Tela de gerenciamento administrativo do SIGMA.**
-
-*Inserir captura da tela ManagerDashboard ou de uma tela administrativa de gerenciamento de contas.*
-
-Fonte: Autoria Própria (2026).
-
-A Figura 6 apresenta uma das interfaces administrativas do SIGMA, utilizadas para acompanhar e gerenciar os registros da plataforma.
 
 A área administrativa possui funcionalidades específicas relacionadas ao gerenciamento dos participantes cadastrados, incluindo usuários, empresas e profissionais.
 
