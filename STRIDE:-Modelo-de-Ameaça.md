@@ -394,14 +394,6 @@ A existência das interfaces administrativas demonstra a disponibilidade de func
 
 ### 9.7. Análise do registro de operações no PHP e MariaDB
 
-**Figura 7 — Trecho do código relacionado às operações de armazenamento no banco de dados do SIGMA.**
-
-*Inserir captura de um endpoint PHP responsável por criar ou modificar registros e do código de persistência no MariaDB.*
-
-Fonte: Autoria Própria (2026).
-
-A Figura 7 deverá apresentar parte do código-fonte do SIGMA responsável pelo processamento de requisições e armazenamento de informações no banco de dados.
-
 A arquitetura da aplicação utiliza PHP para receber e processar operações encaminhadas pelas interfaces React, enquanto o MariaDB é responsável por armazenar os registros utilizados pelo sistema.
 
 Essa estrutura permite a implementação de mecanismos de auditoria diretamente no servidor, associando cada operação relevante à identidade autenticada.
