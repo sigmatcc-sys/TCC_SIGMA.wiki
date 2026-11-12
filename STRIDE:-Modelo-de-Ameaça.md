@@ -449,3 +449,193 @@ A existência de diferentes perfis e operações torna importante a implementaç
 A utilização de PHP e MariaDB possibilita estruturar mecanismos de rastreabilidade no servidor, incluindo registros de operações, históricos de alterações e informações temporais. Entretanto, sua efetiva implementação e confiabilidade precisam ser confirmadas por meio da análise do código-fonte e de testes.
 
 Dessa forma, a aplicação do STRIDE contribui para orientar melhorias na segurança do SIGMA, fortalecendo a rastreabilidade, a integridade dos registros de auditoria e a capacidade de investigar operações realizadas por usuários, empresas, profissionais e administradores.
+
+## 12. D — Denial of Service (Negação de Serviço)
+
+O *Denial of Service* (DoS), ou negação de serviço, é uma ameaça que busca reduzir ou interromper a disponibilidade de um sistema, impedindo que usuários legítimos acessem suas funcionalidades. Isso pode ocorrer por meio de um volume excessivo de requisições, tentativas repetidas de autenticação, consumo anormal de recursos ou exploração de operações que exigem processamento intensivo.
+
+A principal propriedade de segurança relacionada a essa ameaça é a **disponibilidade**, responsável por assegurar que os serviços permaneçam acessíveis quando necessários.
+
+No SIGMA, ataques de negação de serviço podem afetar o processo de login, o envio de mensagens, a consulta e publicação de anúncios, a recuperação de senha e os serviços administrativos. A análise considera a aplicação React, os endpoints PHP, o servidor Apache e o MariaDB, observando os controles capazes de limitar abusos e registrar comportamentos anormais.
+
+### 12.1. Análise da autenticação e das tentativas repetidas de login
+
+<!-- INSERIR PRINT REAL: tela de login do SIGMA, ocultando credenciais e dados pessoais. -->
+
+A autenticação é uma das funcionalidades mais expostas a tentativas repetidas de acesso, uma vez que usuários não autenticados podem enviar credenciais inválidas ao servidor. Um número elevado dessas requisições pode aumentar o processamento necessário para verificar senhas e consultar o banco de dados.
+
+No código examinado, a rotina de autenticação possui um mecanismo de limitação de tentativas que considera perfil, endereço IP e e-mail. Os controles utilizam uma janela de 15 minutos e retornam o código HTTP `429` quando o limite é atingido. Essa implementação reduz o risco de abuso concentrado contra um mesmo conjunto de identificação, embora não elimine ataques distribuídos ou limitações de recursos da infraestrutura.
+
+É importante verificar, durante testes controlados, se os bloqueios são aplicados antes da autenticação e se novas tentativas não impedem permanentemente o acesso de usuários legítimos.
+
+### 12.2. Análise do envio de mensagens
+
+<!-- INSERIR PRINT REAL: tela de mensagens e, se possível, resposta de limite em ambiente de teste. -->
+
+O sistema de mensagens permite a comunicação entre usuários, empresas e profissionais. Por depender de requisições ao servidor e de operações de escrita no banco de dados, esse mecanismo pode ser alvo de envio excessivo de conteúdo.
+
+No backend analisado, há uma rotina de limitação de mensagens autenticadas que contabiliza requisições por conta em uma janela de 60 segundos e prevê a resposta HTTP `429` quando o número de envios supera 30 nesse período.
+
+Essa proteção contribui para impedir abusos simples, mas não deve ser confundida com uma garantia de disponibilidade. Como o armazenamento dos contadores depende de arquivos temporários locais, a resistência a falhas de escrita, múltiplas instâncias e consumo total dos recursos do servidor deve ser avaliada separadamente.
+
+### 12.3. Análise das requisições entre React e PHP
+
+<!-- INSERIR PRINT REAL: aba Rede/Network do navegador com uma requisição legítima; ocultar cookies, tokens e identificadores sensíveis. -->
+
+As interfaces React encaminham requisições aos endpoints PHP para consultar, cadastrar, editar e gerenciar informações. Um agente mal-intencionado pode tentar repetir chamadas à API em frequência elevada, contornando as restrições disponíveis na interface.
+
+Por essa razão, o controle de disponibilidade deve existir no servidor, independentemente da tela utilizada. Recomenda-se limitar operações custosas, definir limites de tamanho das requisições, estabelecer tempos máximos de processamento e observar o comportamento das consultas realizadas no MariaDB.
+
+Na implementação inspecionada, o serviço de auditoria identifica picos de operações `POST` registradas e pode gerar alertas de segurança quando são contabilizadas 60 ou mais operações em cinco minutos pela mesma origem. Esse mecanismo serve à **detecção**, não necessariamente ao bloqueio automático de todas as requisições.
+
+### 12.4. Análise da recuperação e confirmação de e-mail
+
+<!-- INSERIR PRINT REAL: tela de recuperação ou confirmação de cadastro, sem mostrar links contendo tokens. -->
+
+O SIGMA utiliza e-mail em operações como recuperação de senha e confirmação de cadastro. Solicitações excessivas podem consumir recursos do servidor e gerar volume indesejado de mensagens enviadas pelo serviço de correio eletrônico.
+
+Nesse cenário, é necessário avaliar a presença de limites por conta, origem e intervalo de tempo, além da possibilidade de impedir reenvios sucessivos e tentativas de exploração dos links de confirmação. Mensagens de erro devem evitar exposição desnecessária sobre a existência de contas.
+
+A existência do Gmail OAuth 2.0 demonstra a integração de envio de mensagens, mas não comprova, isoladamente, a resistência do fluxo a ataques de negação de serviço.
+
+### 12.5. Análise da infraestrutura Apache e MariaDB
+
+<!-- INSERIR PRINT REAL: painel do XAMPP com Apache e MariaDB em execução, sem divulgar configurações sensíveis. -->
+
+A disponibilidade do SIGMA depende também dos recursos físicos e lógicos do ambiente de hospedagem. Mesmo quando o PHP aplica limites a determinadas ações, a saturação de conexões HTTP, processos do Apache ou consultas SQL pode comprometer o funcionamento da plataforma.
+
+É recomendável estabelecer limites de conexões, configurar adequadamente os tempos de execução, monitorar o uso de CPU, memória e banco de dados, e manter cópias de segurança testadas. O ambiente local XAMPP utilizado no desenvolvimento não equivale a uma infraestrutura de produção preparada para resistir a ataques volumétricos.
+
+### 12.6. Análise do monitoramento e dos alertas de segurança
+
+<!-- INSERIR PRINT REAL: painel administrativo de alertas, com dados de teste ou dados pessoais ocultados. -->
+
+A identificação de tentativas anormais é importante para responder a incidentes de indisponibilidade. Registros que indiquem falhas repetidas de login, requisições negadas ou picos de operações podem auxiliar os administradores a reconhecer padrões de abuso.
+
+O código analisado contém geração de alertas associados a falhas de autenticação, requisições negadas e picos de operações. Esses mecanismos ampliam a capacidade de observação do sistema, mas devem ser complementados por monitoramento da infraestrutura e procedimentos de resposta a incidentes.
+
+## 13. Medidas de prevenção e mitigação
+
+Com base na análise da categoria *Denial of Service*, destacam-se as seguintes medidas:
+
+- **Limitação de tentativas de autenticação:** restringir repetições excessivas de login, utilizando respostas HTTP adequadas e períodos de espera.
+- **Controle de envios:** limitar a frequência das mensagens e das solicitações de e-mail.
+- **Proteção dos endpoints:** aplicar regras de limitação e validação no servidor, sem depender exclusivamente da interface React.
+- **Monitoramento e alertas:** registrar comportamentos anormais para investigação administrativa.
+- **Otimização das consultas:** revisar índices, paginação e limites de consultas MariaDB.
+- **Configuração da infraestrutura:** ajustar limites de conexões, tempo de execução e consumo de recursos.
+- **Recuperação operacional:** manter backups testados e procedimentos para retomada do serviço.
+- **Testes controlados:** verificar limitações e recuperação do serviço em ambiente autorizado, evitando testes volumétricos em produção.
+
+As medidas já presentes no código precisam ser verificadas em execução para confirmar sua eficácia diante de situações reais de sobrecarga e indisponibilidade.
+
+## 14. Conclusão
+
+A análise da categoria *Denial of Service* permitiu identificar riscos relacionados à disponibilidade do SIGMA, especialmente nas operações de autenticação, mensagens, recuperação de conta e comunicação entre o frontend React e os endpoints PHP.
+
+A inspeção do código demonstrou a existência de controles de limitação de tentativas de login, controle do envio de mensagens e geração de alertas para comportamentos anormais. Entretanto, esses recursos não garantem, por si só, a continuidade do serviço diante de ataques distribuídos ou de saturação da infraestrutura Apache/MariaDB.
+
+Assim, a aplicação do STRIDE contribui para orientar melhorias na disponibilidade, no monitoramento e na capacidade de resposta a incidentes, destacando a importância de testes seguros e acompanhamento contínuo da aplicação.
+
+---
+
+## 15. E — Elevation of Privilege (Elevação de Privilégio)
+
+O *Elevation of Privilege*, ou elevação de privilégio, ocorre quando um indivíduo obtém permissões superiores às que lhe foram atribuídas, passando a executar operações reservadas a outros usuários ou a administradores.
+
+A principal propriedade de segurança relacionada a essa ameaça é a **autorização**, associada ao princípio do menor privilégio: cada conta deve acessar somente os recursos necessários às suas funções.
+
+No SIGMA, essa ameaça merece atenção devido à separação entre usuários, empresas, profissionais e administradores. Uma falha no controle de acesso pode permitir que um perfil comum execute funções administrativas, altere anúncios de terceiros, consulte conversas alheias ou realize operações fora de suas permissões.
+
+### 15.1. Análise da separação entre os perfis da plataforma
+
+<!-- INSERIR PRINTS REAIS: dashboards de usuário, empresa, profissional e administrador, preferencialmente em uma sequência de imagens. -->
+
+O SIGMA apresenta páginas e funcionalidades específicas para cada perfil. Essa diferenciação facilita o uso da plataforma, mas a ocultação de botões e rotas na interface não constitui uma barreira de segurança suficiente.
+
+As permissões devem ser verificadas em cada operação pelo backend PHP. No código examinado, existe uma rotina que compara o perfil e o identificador recebidos com a identidade registrada na sessão autenticada, recusando o acesso quando essas informações não correspondem.
+
+Essa verificação contribui para o isolamento entre contas, embora cada endpoint ainda precise ser analisado individualmente para assegurar que utilize os controles corretos.
+
+### 15.2. Análise do acesso às funcionalidades administrativas
+
+<!-- INSERIR PRINT REAL: painel administrativo e resposta HTTP de uma tentativa autorizada de teste com conta comum; não expor sessão. -->
+
+O acesso administrativo permite consultar registros de segurança, investigar incidentes e executar operações de gerenciamento sobre outras contas. Por isso, o comprometimento dessas permissões pode gerar impactos significativos.
+
+Na versão analisada, a API de auditoria e a API de incidentes invocam uma verificação de perfil administrativo no servidor. A ausência da identidade administrativa leva à rejeição com HTTP `403`.
+
+Operações críticas de contenção também exigem confirmação de senha administrativa. Esse requisito fornece uma camada adicional de proteção, mas sua eficácia depende da autenticação correta, do uso apropriado do MFA e da proteção da sessão do administrador.
+
+### 15.3. Análise da edição e propriedade dos anúncios
+
+<!-- INSERIR PRINT REAL: tela de gerenciamento de anúncios de empresa/profissional e evidência da tentativa negada com duas contas de teste. -->
+
+Empresas e profissionais podem criar e gerenciar anúncios próprios. Uma tentativa de elevação de privilégio pode ocorrer quando um participante manipula o identificador do anúncio ou do proprietário para editar recursos de outra conta.
+
+O backend possui uma rotina de validação dos campos de proprietário que verifica se o solicitante corresponde ao perfil e identificador associados à operação. Entretanto, a presença dessa rotina não comprova automaticamente que todos os fluxos de anúncios a utilizem de maneira correta.
+
+O teste apropriado consiste em autenticar duas contas de teste distintas e verificar se uma delas é impedida de alterar o anúncio pertencente à outra. A validação deve ocorrer no servidor e o registro original deve permanecer inalterado.
+
+### 15.4. Análise do sistema de mensagens
+
+<!-- INSERIR PRINT REAL: lista de conversas de uma conta de teste e requisição de acesso negada a conversa de outra conta, com identificadores ocultados. -->
+
+As mensagens são informações privadas compartilhadas entre participantes autorizados. Uma falha de autorização pode permitir que uma conta consulte uma conversa de terceiros ou envie mensagens utilizando a identidade de outro perfil.
+
+O código examinado aplica verificações de identidade antes de determinadas operações de mensagens, diferenciando usuários, empresas e profissionais. Também apresenta consultas destinadas a verificar a participação nas conversas.
+
+É necessário testar os dois níveis de autorização: a identidade da conta que realiza a requisição e o vínculo efetivo dessa conta com a conversa consultada.
+
+### 15.5. Análise de sessões e revogação de acesso
+
+<!-- INSERIR PRINT REAL: página Minhas Sessões ou registro de revogação, sem revelar cookies ou tokens. -->
+
+A manutenção indevida de uma sessão pode permitir que um participante continue acessando recursos após bloqueio ou encerramento do acesso.
+
+A versão analisada consulta registros de sessão no MariaDB para verificar revogação, validade e atividade. Também inclui a consulta aos bloqueios temporários de contas associados a incidentes de segurança.
+
+Esses controles reduzem o risco de acesso persistente por contas bloqueadas. Entretanto, a verificação prática exige utilizar uma conta de teste, revogar sua sessão e confirmar que operações protegidas subsequentes sejam recusadas.
+
+### 15.6. Análise da proteção CSRF e de operações críticas
+
+<!-- INSERIR PRINT REAL: resposta à operação sem token CSRF, sem exibir o token legítimo. -->
+
+Operações que modificam informações precisam garantir que a requisição tenha origem em uma sessão autorizada e cumpra as verificações exigidas para a ação.
+
+No backend examinado, a rotina de proteção CSRF compara o token recebido no cabeçalho com o token associado à sessão. A API administrativa de incidentes exige essa verificação para operações `POST`.
+
+A proteção CSRF não substitui o controle de autorização, mas o complementa, reduzindo o risco de execução indevida de ações na sessão de um participante autenticado.
+
+### 15.7. Análise do princípio do menor privilégio no MariaDB
+
+<!-- INSERIR PRINT REAL: evidência das permissões da conta técnica de banco, ocultando credenciais. -->
+
+As permissões da conta técnica utilizada pelo PHP para acessar o MariaDB devem ser limitadas às operações necessárias. Uma conta com privilégios administrativos completos amplia o impacto de eventuais vulnerabilidades nos endpoints.
+
+Recomenda-se empregar um usuário específico da aplicação, controlar permissões por banco e revisar acessos administrativos. Também é necessário restringir consultas e modificações a registros pertencentes ao solicitante autenticado.
+
+A inspeção das rotinas de autorização do PHP não confirma as permissões efetivamente configuradas no servidor MariaDB, que precisam ser verificadas separadamente.
+
+## 16. Medidas de prevenção e mitigação
+
+A categoria *Elevation of Privilege* evidencia a importância de combinar os seguintes controles:
+
+- **Autorização no servidor:** verificar perfil e identidade autenticada em todos os endpoints protegidos.
+- **Controle de propriedade:** confirmar a titularidade de anúncios, avaliações, perfis e participação em conversas.
+- **Restrição administrativa:** exigir autenticação administrativa e confirmação adicional para operações críticas.
+- **Gerenciamento de sessões:** verificar validade e revogação antes da execução de ações protegidas.
+- **Proteção contra CSRF:** validar tokens para operações que alteram informações.
+- **Menor privilégio:** limitar as permissões da aplicação e da conta de banco de dados.
+- **Auditoria de acessos negados:** registrar tentativas não autorizadas sem expor informações sensíveis.
+- **Testes entre perfis:** comparar o comportamento de usuários, empresas, profissionais e administradores em operações equivalentes.
+
+A existência de rotinas de autorização deve ser complementada por testes específicos em cada endpoint, incluindo tentativas de manipulação de identificadores e acesso direto às APIs.
+
+## 17. Conclusão
+
+A análise da categoria *Elevation of Privilege* permitiu identificar riscos decorrentes da separação de permissões entre os diferentes perfis do SIGMA e das operações administrativas da plataforma.
+
+A inspeção do código revelou mecanismos de verificação da identidade autenticada, restrição de APIs administrativas, controle de propriedade, proteção CSRF e verificação de sessões revogadas. Esses mecanismos representam medidas relevantes de mitigação, mas não comprovam a ausência de falhas em todos os fluxos da aplicação.
+
+Dessa forma, o STRIDE contribui para orientar a validação do controle de acesso e do princípio do menor privilégio, fortalecendo a proteção de informações, anúncios, mensagens e funções administrativas.
