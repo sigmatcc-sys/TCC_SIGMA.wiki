@@ -498,15 +498,7 @@ Nesse cenário, é necessário avaliar a presença de limites por conta, origem 
 
 A existência do Gmail OAuth 2.0 demonstra a integração de envio de mensagens, mas não comprova, isoladamente, a resistência do fluxo a ataques de negação de serviço.
 
-### 12.5. Análise da infraestrutura Apache e MariaDB
-
-<!-- INSERIR PRINT REAL: painel do XAMPP com Apache e MariaDB em execução, sem divulgar configurações sensíveis. -->
-
-A disponibilidade do SIGMA depende também dos recursos físicos e lógicos do ambiente de hospedagem. Mesmo quando o PHP aplica limites a determinadas ações, a saturação de conexões HTTP, processos do Apache ou consultas SQL pode comprometer o funcionamento da plataforma.
-
-É recomendável estabelecer limites de conexões, configurar adequadamente os tempos de execução, monitorar o uso de CPU, memória e banco de dados, e manter cópias de segurança testadas. O ambiente local XAMPP utilizado no desenvolvimento não equivale a uma infraestrutura de produção preparada para resistir a ataques volumétricos.
-
-### 12.6. Análise do monitoramento e dos alertas de segurança
+### 12.5. Análise do monitoramento e dos alertas de segurança
 
 <!-- INSERIR PRINT REAL: painel administrativo de alertas, com dados de teste ou dados pessoais ocultados. -->
 
