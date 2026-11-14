@@ -597,26 +597,6 @@ A versão analisada consulta registros de sessão no MariaDB para verificar revo
 
 Esses controles reduzem o risco de acesso persistente por contas bloqueadas. Entretanto, a verificação prática exige utilizar uma conta de teste, revogar sua sessão e confirmar que operações protegidas subsequentes sejam recusadas.
 
-### 15.6. Análise da proteção CSRF e de operações críticas
-
-<!-- INSERIR PRINT REAL: resposta à operação sem token CSRF, sem exibir o token legítimo. -->
-
-Operações que modificam informações precisam garantir que a requisição tenha origem em uma sessão autorizada e cumpra as verificações exigidas para a ação.
-
-No backend examinado, a rotina de proteção CSRF compara o token recebido no cabeçalho com o token associado à sessão. A API administrativa de incidentes exige essa verificação para operações `POST`.
-
-A proteção CSRF não substitui o controle de autorização, mas o complementa, reduzindo o risco de execução indevida de ações na sessão de um participante autenticado.
-
-### 15.7. Análise do princípio do menor privilégio no MariaDB
-
-<!-- INSERIR PRINT REAL: evidência das permissões da conta técnica de banco, ocultando credenciais. -->
-
-As permissões da conta técnica utilizada pelo PHP para acessar o MariaDB devem ser limitadas às operações necessárias. Uma conta com privilégios administrativos completos amplia o impacto de eventuais vulnerabilidades nos endpoints.
-
-Recomenda-se empregar um usuário específico da aplicação, controlar permissões por banco e revisar acessos administrativos. Também é necessário restringir consultas e modificações a registros pertencentes ao solicitante autenticado.
-
-A inspeção das rotinas de autorização do PHP não confirma as permissões efetivamente configuradas no servidor MariaDB, que precisam ser verificadas separadamente.
-
 ## 16. Medidas de prevenção e mitigação
 
 A categoria *Elevation of Privilege* evidencia a importância de combinar os seguintes controles:
